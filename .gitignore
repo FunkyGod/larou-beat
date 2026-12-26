@@ -37,3 +37,4 @@ node_modules/
 /v2/publish/*/_*.txt
 /v2/publish/xiaohongshu-publish/
 /v2/publish/xiaohongshu/smoke.png
+/v2/publish/_*.png
