@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Cured Beat: Ajiao's Kitchen Symphony",
+    "desc": "A vertical pixel rhythm game: follow a 128 BPM Sichuan New-Year electronic track and chop, skewer and flip 9 kinds of cured meats with one thumb.",
+    "howto": [
+      "Tap anywhere to chop (ribs, pig head, cured fish)",
+      "Hold anywhere to skewer (sausage, pig tail and more)",
+      "Swipe quickly to flip (chicken, duck, goose)",
+      "Follow the beat; if the stove fire hits zero, the kitchen closes early"
+    ],
+    "hint": "Tap to chop, hold to skewer, swipe to flip",
+    "tags": ["Music", "Rhythm", "Pixel"]
+  },
+  "ui": {
+    "retryLevel": "Again",
+    "nextLevel": "Continue",
+    "levelProgress": "Score {score}",
+    "statusProgress": "Score {score}",
+    "demoMissed": "Stove out"
+  }
+}

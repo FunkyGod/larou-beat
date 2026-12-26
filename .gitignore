@@ -28,3 +28,12 @@ node_modules/
 /prototype/
 /build.py
 /docs/planning/
+
+# 发布产物（本地构建/证据，不入库）
+/v2/publish/larou-*.zip
+/v2/publish/*/dist/
+/v2/publish/*/dy_evidence*/
+/v2/publish/*/*.json
+/v2/publish/*/_*.txt
+/v2/publish/xiaohongshu-publish/
+/v2/publish/xiaohongshu/smoke.png

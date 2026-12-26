@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#2a1650">
+<meta name="openplay-orientation" content="portrait">
+<title>腊味节拍 · 阿椒的灶房交响</title>
+<style>
+  :root { color-scheme: dark; }
+  html, body {
+    margin: 0; padding: 0; height: 100%; width: 100%;
+    background: #241246; overflow: hidden; overscroll-behavior: none;
+  }
+  body {
+    -webkit-user-select: none; user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-user-drag: none;
+    -webkit-tap-highlight-color: transparent;
+    font-family: ui-monospace, Menlo, Consolas, "Courier New", monospace;
+  }
+  #viewport {
+    position: fixed; inset: 0;
+    box-sizing: border-box;
+    display: flex; align-items: center; justify-content: center;
+    padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px)
+             env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+    /* 安全区外条带使用与明亮版同色系渐变（非黑色） */
+    background: linear-gradient(180deg, #241246 0%, #4a2066 34%, #8a2f6a 64%, #d9483e 86%, #ff8a3c 100%);
+    touch-action: none;
+  }
+  #stage {
+    display: block;
+    background: #000;
+    outline: none;
+    touch-action: none;
+    image-rendering: -moz-crisp-edges;
+    image-rendering: crisp-edges;
+    image-rendering: pixelated;
+  }
+  #rotate-hint {
+    position: fixed; inset: 0; z-index: 50;
+    display: none; align-items: center; justify-content: center; flex-direction: column;
+    background: #140c1e; color: #ffe27a;
+    font-family: ui-monospace, Menlo, Consolas, "Courier New", monospace;
+    text-align: center; letter-spacing: 2px;
+    touch-action: none;
+  }
+  #rotate-hint .rot-icon {
+    width: 46px; height: 70px; margin-bottom: 22px;
+    border: 4px solid #ffe27a; border-radius: 8px;
+    box-shadow: 0 0 0 2px #21192e, 0 0 24px rgba(255, 179, 72, .55);
+    animation: rot-wobble 1.5s ease-in-out infinite;
+  }
+  #rotate-hint .rot-title { font-size: 22px; font-weight: bold; margin-bottom: 10px; }
+  #rotate-hint .rot-sub { font-size: 12px; color: #ffb348; }
+  @keyframes rot-wobble {
+    0%, 100% { transform: rotate(-90deg); }
+    50% { transform: rotate(0deg); }
+  }
+</style>
+</head>
+<body>
+<div id="viewport">
+  <canvas id="stage" width="270" height="480" tabindex="0" aria-label="腊味节拍游戏画面"></canvas>
+</div>
+
+<script src="douyin-interact-bridge-sdk.js"></script>
+<script>
+/*__ASSETS__*/
+</script>
+<script>
+/*__ASSETS_JS__*/
+</script>
+<script>
+/*__SHELL__*/
+</script>
+<script>
+/*__AUDIO__*/
+</script>
+<script>
+/*__GAME__*/
+</script>
+</body>
+</html>
