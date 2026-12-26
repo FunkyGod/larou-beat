@@ -8,9 +8,9 @@
 | Cloudflare Pages | ✅ 已部署 | https://larou-beat.funkygod.vip | `tools/build-pages.mjs` → `dist/pages/index.html` | 项目 `larou-beat`，GitHub `FunkyGod/larou-beat` main 自动构建；CNAME `larou-beat.funkygod.vip` → `larou-beat.pages.dev`；部署 `4a4b03f4` 成功 |
 | GitHub | ✅ 已推送 | https://github.com/FunkyGod/larou-beat | 仓库根 | MIT；提交 `FunkyGod <39259580+FunkyGod@users.noreply.github.com>`；已脱敏（.gitignore 排除大备份/素材源/日志） |
 | TapTap 开发者平台 | ✅ 已上线 | app_id `1212382`，版本 `V-20261226`（version_id `1591534`），类别 music，H5 包 id `987114`；商店页 https://www.taptap.cn/app/1212382 （HTTP 200） | H5 zip（单目录 `larou/index.html`，1.76MB）+ `v2/publish/taptap-platform/` | 历经多次素材驳回：开发者的话引导评价、宣传图拼贴/画风割裂、标题字体平涂描边临时感；v8 改用游戏内原始像素 LOGO 合成统一像素灶房主视觉（`banner-v8.png`/`square-v8.png`，asset `1770395`/`1770391`），17:44 重新提审，**18:04 审核通过并自动发布上线**（日志 `review_approved` + `published`） |
-| 小红书小工具 | ⏳ 审核中 | appId `6b2f4da5261c1b00159eaa6c`，v1.0.0，status=1 | `v2/publish/xiaohongshu/` + `v2/publish/larou-xhs-1.0.0.zip`（1.76MB，6 文件） | 脚本外链化、去 fetch 音频兜底；`audit_artifact.py` PASS（1 warn：assets-data.js 2.29MiB 文本）；用户已扫码确认预览后送审 |
-| 抖音小站 | ⏳ 已投稿·审核中 | task_id `7723451089978182415`，app_id `tt8de3fb5e12cb0c4721`，v0.0.4（仅手机端） | `v2/publish/douyin/`（`dist/index.html` 2.5MB + SDK） | 移除运行时 WebAudio 合成音；4 处 `ctx.clip` 改离屏轨道层/源裁剪；`screen`→`lighter`；画布尺寸改 `window.innerWidth/Height`；`openplay-orientation: portrait`；`dy.deferFeedReady()`；Feed 场景隐藏自绘按钮/操作卡、底部留黑保障平台「进入详情」按钮；check 0 error，selftest 双 DPR 2/2 passed；首屏样式校验通过；门户勾选协议并点「发布到抖音」完成投稿（2026-12-26 13:27） |
-| B站 Toy | 🚧 受阻（平台准入） | 账号「猫咪不吃愚」(mid 36555712) 不在 Toy CLI 白名单；资格申请帖 https://www.bilibili.com/opus/1286004068519510024 | 未生成（单文件 2.5MB 超入口 1MB 上限，需拆分/改 Canvas 版） | 等官方审核+私信通知后再授权打包；`toy_preflight` 需拆分内联资源 |
+| 小红书小工具 | ✅ 已发布 | appId `6b2f4da5261c1b00159eaa6c`，v1.0.0 | `v2/publish/xiaohongshu/` + `v2/publish/larou-xhs-1.0.0.zip`（1.76MB，6 文件） | 脚本外链化、去 fetch 音频兜底；`audit_artifact.py` PASS；用户扫码确认预览后送审；2026-12-26 20:48 审核通过并发布（redapp status=2「已发布」） |
+| 抖音小站 | ✅ 已发布（后台筛选确认） | task_id `7723451089978182415`，app_id `tt8de3fb5e12cb0c4721`，v0.0.4（仅手机端） | `v2/publish/douyin/` | 创作者中心「已发布」筛选包含《腊味节拍》、2026-12-26 13:27、播放 2；不以 CLI published 字段推断审核通过；check 0 error，双 DPR 自检通过 |
+| B站 Toy | ⏳ 待共用账号准入 | 白名单由甲流发布跟进任务统一处理，本任务不重复授权或查资格 | `v2/publish/bilibili-toy/larou-toy.zip`，1,858,292 B，83 文件，入口 3,026 B | 目录与 ZIP 预检均零错误零警告；本地开局/77 图/15 音效通过；未上传或送审 |
 
 ## 审核回查清单
 
@@ -56,3 +56,16 @@
 - 小红书小工具：appId `6b2f4da5261c1b00159eaa6c` 仍 v1.0.0 status=1「审核中」，rejectReason 为空。
 - 抖音小站：已上线（创作者中心「已发布」，v0.0.4），公开链接 https://play.taptap.com/p/5uuvkr-larou-beat 与 https://larou-beat.funkygod.vip 均 HTTP 200。
 - B站 Toy：账号不在 Toy CLI 白名单（TOY_AUTH_DENIED），等官方资格审核。
+
+### 2026-12-26 20:10（北京时间）中断续接核验
+
+- 只读实时核对 TapTap V-20261226：仍为 online，review_approved 与 published 均为18:04:36；未重复上传、提审或发布。小红书 v1.0.0 仍审核中，驳回原因空。
+- 已完成回归日志：软件渲染170/170、GPU 170/170、独立验收25/25。未重复跑全套；既有 tests/ 与截图/report 改动保持现状，未还原、未提交。主版本无 diff。
+- Pages 公开站实际开局证据：`v2/publish/bilibili-toy/verification/public-diagnostic.json`，独立无头 Chrome 原生 trusted 输入，title→playing，84.375s音乐、15音效、无控制台错误/异常。
+- TapTap Play 正式公开入口已实际验证：独立无头浏览器访问 /p/ 地址，连接其跨站 OOPIF，按实际画布缩放换算原生点击坐标后 title→playing；AudioContext running、BGM 84.375s、15/15音效、missing=[]、无异常。证据 `v2/publish/bilibili-toy/verification/play-public.json` 与 `play-public.png`。前次未开局是验收器未连接跨进程 frame，以及点击 iframe 中心落在缩小画布边缘；未改线上游戏，未接管用户账号会话或 OAuth。
+- B站待发布 ZIP 已备齐，继续由统一账号准入任务处理；无需用户扫码、实名、验证码或付费。小红书与B站仍待外部平台结果。
+
+### 2026-12-26 21:00（北京时间）实时回查：小红书小工具已发布
+
+- 小红书小工具：redapp 实时查询 appId `6b2f4da5261c1b00159eaa6c` v1.0.0，`status=2`「已发布」，`rejectReason` 为空（redapp list 显示 `gmtUpdate 2026-12-26 20:48:46`）。
+- 至此《腊味节拍》主要平台均已上线/发布：TapTap Play、TapTap 开发者平台（https://www.taptap.cn/app/1212382 ）、Cloudflare Pages、抖音小站、小红书小工具、GitHub。仅 B站 Toy 受账号 Toy CLI 白名单限制（TOY_AUTH_DENIED），等平台资格审核。
