@@ -7,7 +7,7 @@
 | TapTap Play | ✅ 已上线 | https://play.taptap.com/p/5uuvkr-larou-beat （game id `u-qfnyx5vtyx`，code `5uuvkr`，快照 `20f07789bed24b9efb83`） | `v2/publish/taptap-play/` | 注入 `tap-host-bridge.js`、安全区 CSS；`game.json`：desc 45 字、`inputs:["tap","swipe","mouse"]`、`ai:false`、`devModel:"undisclosed"`；无头 smoke 无报错 |
 | Cloudflare Pages | ✅ 已部署 | https://larou-beat.funkygod.vip | `tools/build-pages.mjs` → `dist/pages/index.html` | 项目 `larou-beat`，GitHub `FunkyGod/larou-beat` main 自动构建；CNAME `larou-beat.funkygod.vip` → `larou-beat.pages.dev`；部署 `4a4b03f4` 成功 |
 | GitHub | ✅ 已推送 | https://github.com/FunkyGod/larou-beat | 仓库根 | MIT；提交 `FunkyGod <39259580+FunkyGod@users.noreply.github.com>`；已脱敏（.gitignore 排除大备份/素材源/日志） |
-| TapTap 开发者平台 | ⏳ 审核中（四次提审） | app_id `1212382`，版本 `V-20261226`（audit_id `1591534`），类别 music，H5 包 id `987114` | H5 zip（单目录 `larou/index.html`，1.76MB）+ `v2/publish/taptap-platform/` | 前三次驳回：开发者的话引导评价、宣传图拼贴/画风割裂、标题字体平涂描边临时感；v8 改用游戏内原始像素 LOGO `assets/v2/sprites/logo.png` 合成到统一像素灶房主视觉（`banner-v8.png` 2048×1152 / `square-v8.png` 1440×1440，留白与暖色光晕投影，asset `1770395`/`1770391`），已上传回填并回读一致，precheck passed、blockers=[]；2026-12-26 17:44 重新提审，audit_id `1591534` reviewing；隐私/AI 声明/适龄 8+ 已提交 |
+| TapTap 开发者平台 | ✅ 已上线 | app_id `1212382`，版本 `V-20261226`（version_id `1591534`），类别 music，H5 包 id `987114`；商店页 https://www.taptap.cn/app/1212382 （HTTP 200） | H5 zip（单目录 `larou/index.html`，1.76MB）+ `v2/publish/taptap-platform/` | 历经多次素材驳回：开发者的话引导评价、宣传图拼贴/画风割裂、标题字体平涂描边临时感；v8 改用游戏内原始像素 LOGO 合成统一像素灶房主视觉（`banner-v8.png`/`square-v8.png`，asset `1770395`/`1770391`），17:44 重新提审，**18:04 审核通过并自动发布上线**（日志 `review_approved` + `published`） |
 | 小红书小工具 | ⏳ 审核中 | appId `6b2f4da5261c1b00159eaa6c`，v1.0.0，status=1 | `v2/publish/xiaohongshu/` + `v2/publish/larou-xhs-1.0.0.zip`（1.76MB，6 文件） | 脚本外链化、去 fetch 音频兜底；`audit_artifact.py` PASS（1 warn：assets-data.js 2.29MiB 文本）；用户已扫码确认预览后送审 |
 | 抖音小站 | ⏳ 已投稿·审核中 | task_id `7723451089978182415`，app_id `tt8de3fb5e12cb0c4721`，v0.0.4（仅手机端） | `v2/publish/douyin/`（`dist/index.html` 2.5MB + SDK） | 移除运行时 WebAudio 合成音；4 处 `ctx.clip` 改离屏轨道层/源裁剪；`screen`→`lighter`；画布尺寸改 `window.innerWidth/Height`；`openplay-orientation: portrait`；`dy.deferFeedReady()`；Feed 场景隐藏自绘按钮/操作卡、底部留黑保障平台「进入详情」按钮；check 0 error，selftest 双 DPR 2/2 passed；首屏样式校验通过；门户勾选协议并点「发布到抖音」完成投稿（2026-12-26 13:27） |
 | B站 Toy | 🚧 受阻（平台准入） | 账号「猫咪不吃愚」(mid 36555712) 不在 Toy CLI 白名单；资格申请帖 https://www.bilibili.com/opus/1286004068519510024 | 未生成（单文件 2.5MB 超入口 1MB 上限，需拆分/改 Canvas 版） | 等官方审核+私信通知后再授权打包；`toy_preflight` 需拆分内联资源 |
@@ -49,3 +49,10 @@
 - 小红书小工具：appId `6b2f4da5261c1b00159eaa6c` 仍 v1.0.0 status=1「审核中」，rejectReason 为空。
 - 抖音小站：已确认上线（创作者中心「已发布」列表，13:27，v0.0.4），本轮未重复提交。
 - 公开入口：TapTap Play https://play.taptap.com/p/5uuvkr-larou-beat 与自有站 https://larou-beat.funkygod.vip 均 HTTP 200。
+
+### 2026-12-26 19:50（北京时间）实时回查：TapTap 开发者平台已上线
+
+- TapTap 开发者平台：`get-version` 回读 app `1212382` 版本 `V-20261226`（version_id `1591534`）`status=online`「已上线」，日志 `review_approved` + `published` 时间 1798279476（北京时间 18:04:36）；商店页 https://www.taptap.cn/app/1212382 HTTP 200。v8 宣传图（游戏内像素 LOGO + 统一像素灶房主视觉）已通过审核。
+- 小红书小工具：appId `6b2f4da5261c1b00159eaa6c` 仍 v1.0.0 status=1「审核中」，rejectReason 为空。
+- 抖音小站：已上线（创作者中心「已发布」，v0.0.4），公开链接 https://play.taptap.com/p/5uuvkr-larou-beat 与 https://larou-beat.funkygod.vip 均 HTTP 200。
+- B站 Toy：账号不在 Toy CLI 白名单（TOY_AUTH_DENIED），等官方资格审核。
