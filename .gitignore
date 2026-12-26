@@ -1,5 +1,5 @@
 # 构建输出（Cloudflare Pages 构建产物）
-dist/
+/dist/
 
 # 大型中间产物与备份
 assets/v2/_bright_backup/
