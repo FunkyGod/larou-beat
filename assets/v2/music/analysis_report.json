@@ -1,0 +1,586 @@
+{
+  "generatedBy": "assets/v2/music/gen_music.py",
+  "bpm": 128.0,
+  "durationSec": 84.375,
+  "file": {
+    "wavBytes": 14883796,
+    "mp3Bytes": 1350843,
+    "mp3Bitrate": "128kbps CBR",
+    "sampleRate": 44100,
+    "channels": 2,
+    "samples": 3720938,
+    "durationSec": 84.375,
+    "peakDbFS": -1.84,
+    "rmsDbFS": -16.21,
+    "approxLufs": -13.54,
+    "crestDb": 14.36,
+    "clippedSamples": 0
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "开灶",
+      "startSec": 0.0,
+      "endSec": 7.5,
+      "rmsDbFS": -19.04,
+      "peakDbFS": -3.9,
+      "crestDb": 15.1
+    },
+    {
+      "id": "verse",
+      "name": "上桌",
+      "startSec": 7.5,
+      "endSec": 22.5,
+      "rmsDbFS": -17.62,
+      "peakDbFS": -2.96,
+      "crestDb": 14.7
+    },
+    {
+      "id": "build",
+      "name": "熏火",
+      "startSec": 22.5,
+      "endSec": 37.5,
+      "rmsDbFS": -16.32,
+      "peakDbFS": -2.22,
+      "crestDb": 14.1
+    },
+    {
+      "id": "drop_a",
+      "name": "九大碗·开席",
+      "startSec": 37.5,
+      "endSec": 52.5,
+      "rmsDbFS": -15.07,
+      "peakDbFS": -1.94,
+      "crestDb": 13.1
+    },
+    {
+      "id": "drop_b",
+      "name": "九大碗·上菜",
+      "startSec": 52.5,
+      "endSec": 67.5,
+      "rmsDbFS": -14.74,
+      "peakDbFS": -2.02,
+      "crestDb": 12.7
+    },
+    {
+      "id": "breathe",
+      "name": "回气",
+      "startSec": 67.5,
+      "endSec": 71.25,
+      "rmsDbFS": -17.29,
+      "peakDbFS": -1.9,
+      "crestDb": 15.4
+    },
+    {
+      "id": "climax",
+      "name": "终爆",
+      "startSec": 71.25,
+      "endSec": 75.0,
+      "rmsDbFS": -13.99,
+      "peakDbFS": -1.84,
+      "crestDb": 12.1
+    },
+    {
+      "id": "outro",
+      "name": "收尾",
+      "startSec": 75.0,
+      "endSec": 84.375,
+      "rmsDbFS": -18.62,
+      "peakDbFS": -2.38,
+      "crestDb": 16.2
+    }
+  ],
+  "barRmsDbFS": [
+    -19.05,
+    -22.41,
+    -18.74,
+    -17.38,
+    -17.65,
+    -17.84,
+    -17.5,
+    -17.4,
+    -17.48,
+    -18.12,
+    -17.46,
+    -17.57,
+    -17.51,
+    -17.32,
+    -17.27,
+    -16.92,
+    -16.22,
+    -15.86,
+    -15.18,
+    -15.06,
+    -14.86,
+    -15.53,
+    -15.11,
+    -14.93,
+    -14.89,
+    -15.44,
+    -15.2,
+    -14.66,
+    -14.52,
+    -15.07,
+    -14.67,
+    -14.51,
+    -15.02,
+    -14.94,
+    -14.8,
+    -14.47,
+    -18.88,
+    -16.13,
+    -14.03,
+    -13.95,
+    -16.55,
+    -18.45,
+    -19.63,
+    -17.31,
+    -25.55
+  ],
+  "anchors": {
+    "motif_beat_8": {
+      "t": 3.75,
+      "midBandJumpDb": 5.39
+    },
+    "motif_beat_10": {
+      "t": 4.6875,
+      "midBandJumpDb": 6.39
+    },
+    "motif_beat_12": {
+      "t": 5.625,
+      "midBandJumpDb": 4.81
+    },
+    "motif_beat_14": {
+      "t": 6.5625,
+      "midBandJumpDb": 2.11
+    },
+    "count_1": {
+      "t": 1.875,
+      "highBandJumpDb": 15.21
+    },
+    "count_2": {
+      "t": 2.3438,
+      "highBandJumpDb": 22.01
+    },
+    "count_3": {
+      "t": 2.8125,
+      "highBandJumpDb": 9.82
+    },
+    "drop_open": {
+      "t": 37.5,
+      "rmsBeforeDb": -19.26,
+      "rmsAfterDb": -14.73,
+      "jumpDb": 4.54
+    },
+    "breathe_stop": {
+      "t": 67.5,
+      "rmsBeforeDb": -13.92,
+      "rmsAfterDb": -17.56,
+      "jumpDb": -3.64
+    },
+    "climax": {
+      "t": 71.25,
+      "rmsBeforeDb": -14.17,
+      "rmsAfterDb": -14.63,
+      "jumpDb": -0.47
+    },
+    "outro": {
+      "t": 75.0,
+      "rmsBeforeDb": -14.02,
+      "rmsAfterDb": -15.28,
+      "jumpDb": -1.26
+    },
+    "last_hit": {
+      "t": 80.625,
+      "rmsBeforeDb": -20.17,
+      "rmsAfterDb": -14.51,
+      "jumpDb": 5.66
+    }
+  },
+  "beatAlignment": {
+    "method": "低频带(32-140Hz) 8ms 能量包络 50% 上升沿 vs 拍点网格（verse/build/drop_a/drop_b 的 4 分底鼓拍，每段跳过首拍避免前段余音）；包络窗本身带来约 +4~5ms 系统读数偏置",
+    "perSection": {
+      "verse": {
+        "beats": 31,
+        "medianSignedMs": 5.8,
+        "medianAbsMs": 5.8,
+        "p90AbsMs": 11.53,
+        "within15msPct": 96.8
+      },
+      "build": {
+        "beats": 31,
+        "medianSignedMs": 5.34,
+        "medianAbsMs": 5.34,
+        "p90AbsMs": 15.5,
+        "within15msPct": 87.1
+      },
+      "drop_a": {
+        "beats": 31,
+        "medianSignedMs": 5.29,
+        "medianAbsMs": 5.29,
+        "p90AbsMs": 6.02,
+        "within15msPct": 100.0
+      },
+      "drop_b": {
+        "beats": 31,
+        "medianSignedMs": 5.59,
+        "medianAbsMs": 5.66,
+        "p90AbsMs": 9.01,
+        "within15msPct": 90.3
+      }
+    },
+    "beatsMeasured": 124,
+    "medianSignedMs": 5.41,
+    "medianAbsMs": 5.44,
+    "meanAbsMs": 6.87,
+    "p90AbsMs": 10.43,
+    "within10msPct": 89.5,
+    "within15msPct": 93.5,
+    "gridQuantization": "全部鼓点/音符落在 1/16 步长整数倍采样位置（误差 < 0.03 ms）"
+  },
+  "spectralBalanceDbRel": {
+    "whole": {
+      "0-60Hz": -9.55,
+      "60-120Hz": -6.41,
+      "120-250Hz": -6.89,
+      "250-500Hz": -10.66,
+      "500-1000Hz": -8.76,
+      "1000-2000Hz": -9.61,
+      "2000-4000Hz": -11.72,
+      "4000-8000Hz": -13.99,
+      "8000-16000Hz": -17.14,
+      "16000-22050Hz": -30.71
+    },
+    "verse": {
+      "0-60Hz": -9.37,
+      "60-120Hz": -6.04,
+      "120-250Hz": -7.13,
+      "250-500Hz": -10.81,
+      "500-1000Hz": -8.4,
+      "1000-2000Hz": -9.92,
+      "2000-4000Hz": -12.25,
+      "4000-8000Hz": -14.67,
+      "8000-16000Hz": -17.44,
+      "16000-22050Hz": -31.06
+    },
+    "drop_b": {
+      "0-60Hz": -9.68,
+      "60-120Hz": -6.88,
+      "120-250Hz": -6.96,
+      "250-500Hz": -10.44,
+      "500-1000Hz": -8.53,
+      "1000-2000Hz": -9.23,
+      "2000-4000Hz": -11.36,
+      "4000-8000Hz": -13.9,
+      "8000-16000Hz": -16.8,
+      "16000-22050Hz": -30.13
+    }
+  },
+  "stereo": {
+    "midRmsDbFS": -16.73,
+    "sideRmsDbFS": -25.63,
+    "sideMinusMidDb": -8.9,
+    "lrCorrelation": 0.772,
+    "monoFoldLossDb": -0.53
+  },
+  "mp3": {
+    "bytes": 1350843,
+    "decodedSamples": 3720938,
+    "decodedDurationSec": 84.375,
+    "durationDiffMs": 0.0,
+    "lagVsWavSamples": 0,
+    "lagVsWavMs": 0.0,
+    "peakDbFS": -1.33,
+    "rmsDbFS": -16.63
+  },
+  "beatmap": {
+    "path": "assets/v2/beatmap.json",
+    "validationErrors": [],
+    "stats": {
+      "notes": 157,
+      "chop": 127,
+      "hold": 12,
+      "flip": 18,
+      "items": {
+        "ribs": 50,
+        "head": 41,
+        "fish": 36,
+        "sausage": 4,
+        "chicken": 7,
+        "duck": 5,
+        "goose": 6,
+        "tail": 4,
+        "leg": 4
+      },
+      "first_t": 3750,
+      "last_t": 80625,
+      "hold_cells": 15,
+      "per_section": {
+        "intro": {
+          "notes": 4,
+          "chop": 4,
+          "hold": 0,
+          "flip": 0,
+          "density": 0.53
+        },
+        "verse": {
+          "notes": 28,
+          "chop": 22,
+          "hold": 3,
+          "flip": 3,
+          "density": 1.87
+        },
+        "build": {
+          "notes": 30,
+          "chop": 23,
+          "hold": 3,
+          "flip": 4,
+          "density": 2.0
+        },
+        "drop_a": {
+          "notes": 32,
+          "chop": 26,
+          "hold": 3,
+          "flip": 3,
+          "density": 2.13
+        },
+        "drop_b": {
+          "notes": 36,
+          "chop": 30,
+          "hold": 1,
+          "flip": 5,
+          "density": 2.4
+        },
+        "breathe": {
+          "notes": 5,
+          "chop": 3,
+          "hold": 1,
+          "flip": 1,
+          "density": 1.33
+        },
+        "climax": {
+          "notes": 10,
+          "chop": 9,
+          "hold": 0,
+          "flip": 1,
+          "density": 2.67
+        },
+        "outro": {
+          "notes": 12,
+          "chop": 10,
+          "hold": 1,
+          "flip": 1,
+          "density": 1.28
+        }
+      },
+      "max_run_8th": 4
+    },
+    "copy": "assets/v2/music/beatmap_v2.json"
+  },
+  "sfx": {
+    "count": 15,
+    "totalBytes": 43077,
+    "totalKB": 42.1,
+    "budgetKB": 200,
+    "okTotal": true,
+    "files": [
+      {
+        "name": "combo",
+        "bytes": 1879,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 150.0,
+        "srcLimitMs": 160,
+        "okDuration": true,
+        "decodedPeakDbFS": -7.97,
+        "decodedRmsDbFS": -19.92,
+        "leadSilenceMs": 0.0
+      },
+      {
+        "name": "count",
+        "bytes": 1670,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 110.0,
+        "srcLimitMs": 120,
+        "okDuration": true,
+        "decodedPeakDbFS": -6.15,
+        "decodedRmsDbFS": -17.23,
+        "leadSilenceMs": 0.0
+      },
+      {
+        "name": "drop_gong",
+        "bytes": 5432,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 600.0,
+        "srcLimitMs": 650,
+        "okDuration": true,
+        "decodedPeakDbFS": -3.13,
+        "decodedRmsDbFS": -17.67,
+        "leadSilenceMs": 0.0
+      },
+      {
+        "name": "firework",
+        "bytes": 6895,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 780.0,
+        "srcLimitMs": 850,
+        "okDuration": true,
+        "decodedPeakDbFS": -4.56,
+        "decodedRmsDbFS": -22.34,
+        "leadSilenceMs": 0.9
+      },
+      {
+        "name": "flip",
+        "bytes": 2088,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 170.0,
+        "srcLimitMs": 180,
+        "okDuration": true,
+        "decodedPeakDbFS": -7.08,
+        "decodedRmsDbFS": -20.62,
+        "leadSilenceMs": 0.0
+      },
+      {
+        "name": "hit_bashi",
+        "bytes": 1670,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 120.0,
+        "srcLimitMs": 140,
+        "okDuration": true,
+        "decodedPeakDbFS": -6.74,
+        "decodedRmsDbFS": -22.0,
+        "leadSilenceMs": 0.0
+      },
+      {
+        "name": "hit_tianyi",
+        "bytes": 1670,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 130.0,
+        "srcLimitMs": 140,
+        "okDuration": true,
+        "decodedPeakDbFS": -5.4,
+        "decodedRmsDbFS": -22.28,
+        "leadSilenceMs": 0.0
+      },
+      {
+        "name": "hit_yaode",
+        "bytes": 1670,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 110.0,
+        "srcLimitMs": 140,
+        "okDuration": true,
+        "decodedPeakDbFS": -8.13,
+        "decodedRmsDbFS": -21.62,
+        "leadSilenceMs": 0.0
+      },
+      {
+        "name": "hold_cell",
+        "bytes": 965,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 70.0,
+        "srcLimitMs": 80,
+        "okDuration": true,
+        "decodedPeakDbFS": -12.91,
+        "decodedRmsDbFS": -28.77,
+        "leadSilenceMs": 0.0
+      },
+      {
+        "name": "hold_end",
+        "bytes": 2088,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 170.0,
+        "srcLimitMs": 180,
+        "okDuration": true,
+        "decodedPeakDbFS": -6.93,
+        "decodedRmsDbFS": -21.9,
+        "leadSilenceMs": 0.0
+      },
+      {
+        "name": "hold_start",
+        "bytes": 2088,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 170.0,
+        "srcLimitMs": 180,
+        "okDuration": true,
+        "decodedPeakDbFS": -7.62,
+        "decodedRmsDbFS": -20.27,
+        "leadSilenceMs": 0.0
+      },
+      {
+        "name": "miss",
+        "bytes": 2297,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 190.0,
+        "srcLimitMs": 200,
+        "okDuration": true,
+        "decodedPeakDbFS": -8.0,
+        "decodedRmsDbFS": -21.75,
+        "leadSilenceMs": 0.0
+      },
+      {
+        "name": "record",
+        "bytes": 4596,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 480.0,
+        "srcLimitMs": 550,
+        "okDuration": true,
+        "decodedPeakDbFS": -5.55,
+        "decodedRmsDbFS": -18.91,
+        "leadSilenceMs": 0.0
+      },
+      {
+        "name": "stove_out",
+        "bytes": 7104,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 800.0,
+        "srcLimitMs": 850,
+        "okDuration": true,
+        "decodedPeakDbFS": -6.42,
+        "decodedRmsDbFS": -21.53,
+        "leadSilenceMs": 0.0
+      },
+      {
+        "name": "ui_tap",
+        "bytes": 965,
+        "maxAllowedBytes": 24576,
+        "okSize": true,
+        "decodedMs": 70.0,
+        "srcLimitMs": 80,
+        "okDuration": true,
+        "decodedPeakDbFS": -10.36,
+        "decodedRmsDbFS": -25.13,
+        "leadSilenceMs": 0.0
+      }
+    ]
+  },
+  "checks": {
+    "peak<=-1dBFS": true,
+    "noClip": true,
+    "duration84.375": true,
+    "sectionsEnergyIncreasing_intro<verse<build<drop_a<drop_b": true,
+    "climaxStrong": true,
+    "breatheDrop": true,
+    "mp3Lag<=5ms": true,
+    "mp3Size<=1.6MB": true,
+    "beatmapValid": true,
+    "beatmap157": true,
+    "sfxCount15": true,
+    "sfxAll<=24KB": true,
+    "sfxTotal<=200KB": true,
+    "sfxDurationsOk": true
+  },
+  "allPass": true
+}

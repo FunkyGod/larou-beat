@@ -1,0 +1,30 @@
+# 构建输出（Cloudflare Pages 构建产物）
+dist/
+
+# 大型中间产物与备份
+assets/v2/_bright_backup/
+assets/v2/_dark_backup/
+assets/v2/_hd_backup/
+assets/v2/_compare_hd.png
+assets/v2/_preview_*.png
+assets/v2/_preview_*.gif
+assets/v2/music/theme.wav
+assets/v2/art_src/
+assets/v2/3d/
+assets/v2/ref_jiudawan/
+v2/fallback/test_128bpm.mp3
+
+# Python / 系统
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+nul
+node_modules/
+*.log
+
+# 旧版 v1 与规划草稿（不随仓库发布）
+/src/
+/prototype/
+/build.py
+/docs/planning/

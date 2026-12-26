@@ -1,0 +1,1391 @@
+{
+ "at": "2026-12-25T16:19:22.411Z",
+ "pass": 82,
+ "fail": 3,
+ "results": [
+  {
+   "id": "A1",
+   "name": "单文件体积≤2MiB 且 12 个素材内联",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "size": 160238,
+    "KiB": 156.5,
+    "dataPngs": 12
+   }
+  },
+  {
+   "id": "A2",
+   "name": "HTML 无外链 http(s) 引用",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "httpRefs": []
+   }
+  },
+  {
+   "id": "A3",
+   "name": "页面加载进入标题页且 __LW 调试口存在",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 540,
+     "h": 960,
+     "vw": 540,
+     "vh": 960,
+     "sw": 540,
+     "sh": 960
+    },
+    "state": "title"
+   }
+  },
+  {
+   "id": "A4",
+   "name": "无外链脚本/样式/图片资源",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "scripts": 0,
+    "links": 0,
+    "imgs": 0,
+    "res": []
+   }
+  },
+  {
+   "id": "A5",
+   "name": "逻辑画布 270×480、标题/视口元信息正确",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "w": 270,
+    "h": 480,
+    "title": "腊味一刀",
+    "meta": "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+   }
+  },
+  {
+   "id": "B1",
+   "name": "标题页点「开灶！」进入对局（1次点击）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "state": "play",
+    "score": 0,
+    "fire": 8,
+    "time": 0.05,
+    "waitMs": 1
+   }
+  },
+  {
+   "id": "B2",
+   "name": "首件固定为腊后腿 first=true、居中、全宽×16px 落刀带（v2）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "item": {
+     "type": "leg",
+     "x": 117,
+     "y": 67.4,
+     "w": 36,
+     "h": 32,
+     "first": true,
+     "bandW": 36,
+     "bandH": 16
+    },
+    "spawnTime": 1.02
+   }
+  },
+  {
+   "id": "B3",
+   "name": "首件下落速度≈0.65倍（缓速儿童教学）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "measuredPxPerSec": 42.5,
+    "expectedPxPerSec": 41.8,
+    "ratio": 1.02
+   }
+  },
+  {
+   "id": "B4",
+   "name": "首件正刀成功：+20分、连击1、灶火回火、首次反馈≤120ms",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "ds": 20,
+    "combo": 1,
+    "dfire": 0.55,
+    "latencyMs": 7,
+    "itemsLeft": 0
+   }
+  },
+  {
+   "id": "B4b",
+   "name": "首刀后弹出「正刀！灶火回升」且引导「滑过红油带」消失",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "toastOk": true,
+    "guideGone": true,
+    "sample": [
+     "正刀！灶火回升",
+     "+20",
+     "年味值",
+     "20",
+     "连击 1  ×1.0",
+     "89"
+    ]
+   }
+  },
+  {
+   "id": "B5a",
+   "name": "首件被歪刀（带上方 y+4 横划）：skew=1、不得分、且「滑过红油带」引导保留",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "stats": {
+     "good": 0,
+     "skew": 1
+    },
+    "score": 10,
+    "guideStill": true,
+    "item": {
+     "x": 117,
+     "y": 77.3,
+     "h": 32,
+     "band": {
+      "y": 85.3,
+      "h": 16
+     }
+    }
+   }
+  },
+  {
+   "id": "B5b",
+   "name": "下一件正刀后引导「滑过红油带」消失、首次正刀标记生效",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "gotNext": true,
+    "good": 1,
+    "score": 30,
+    "guideGone": true,
+    "time": 2.9
+   }
+  },
+  {
+   "id": "C1",
+   "name": "正刀 leg：+20、combo=1、灶火+0.55（扣自然消耗）、目标消失",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "ds": 20,
+    "combo": 1,
+    "dfire": 0.546,
+    "stats": {
+     "good": 1,
+     "skew": 0,
+     "miss": 0
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "name": "5 连击：单刀多目标 20+20+20+20+24=104 分，倍率 1.2，灶火封顶 10",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "score": 104,
+    "combo": 5,
+    "mult": 1.2,
+    "fire": 9.99,
+    "good": 5
+   }
+  },
+  {
+   "id": "C3",
+   "name": "歪刀 ribs：+10、断连、灶火-0.5、目标立即消失",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "ds": 10,
+    "combo": 0,
+    "dfire": -0.507,
+    "stats": {
+     "skew": 1,
+     "miss": 0
+    },
+    "items": 0
+   }
+  },
+  {
+   "id": "C3b",
+   "name": "歪刀后不再追加漏切（420ms 后 miss 仍为 0）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "stats": {
+     "combo": 0,
+     "maxCombo": 0,
+     "mult": 1,
+     "fire": 7.474333333333341,
+     "flowUntil": 0,
+     "sprint": false,
+     "good": 0,
+     "skew": 1,
+     "miss": 0,
+     "maxChain": 0,
+     "cuts": 0,
+     "cutCounts": {},
+     "fx": {
+      "particles": 3,
+      "pops": 1
+     }
+    },
+    "items": 0
+   }
+  },
+  {
+   "id": "C4",
+   "name": "同一刀先碰外框再滑进红油带 → 判正刀而非歪刀",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "stats": {
+     "good": 1,
+     "skew": 0
+    },
+    "score": 20
+   }
+  },
+  {
+   "id": "C5",
+   "name": "起刀入框未碰带即抬起：歪刀一次、不重复计分",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "stats": {
+     "good": 0,
+     "skew": 1
+    },
+    "score": 10,
+    "items": 0
+   }
+  },
+  {
+   "id": "C6",
+   "name": "漏切（真实下落到竹箕）：灶火-0.7、断连、miss=1、不得分",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "stats": {
+     "combo": 0,
+     "maxCombo": 1,
+     "mult": 1,
+     "fire": 7.824496666666675,
+     "flowUntil": 0,
+     "sprint": false,
+     "good": 1,
+     "skew": 0,
+     "miss": 1,
+     "maxChain": 0,
+     "cuts": 1,
+     "cutCounts": {
+      "leg": 1
+     },
+     "fx": {
+      "particles": 5,
+      "pops": 2
+     }
+    },
+    "combo": 0,
+    "dfire": -0.721,
+    "dt": 0.6,
+    "score": 20
+   }
+  },
+  {
+   "id": "C7",
+   "name": "轻点目标不触发切刀/得分",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "score": 0,
+    "items": 1,
+    "paused": false
+   }
+  },
+  {
+   "id": "D1a",
+   "name": "自然流程 t≈12.5 刷出首串香肠：guarantee=true、速度×0.9、megaBand 覆盖整串 24×60",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "time": 12.52,
+    "item": {
+     "x": 168.6,
+     "y": 68.4,
+     "guarantee": true,
+     "speedMul": 0.9
+    },
+    "megaBand": {
+     "relX": 0,
+     "relY": 0,
+     "w": 24,
+     "h": 60,
+     "absY": 68.43661424999999
+    },
+    "sectionBands": 6
+   }
+  },
+  {
+   "id": "D1b",
+   "name": "首串香肠保底：中段一刀切完5节 → 串切×5、+50、本刀+102、灶火+3.5(5×0.3+5连+1+串切+1)",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "ds": 102,
+    "good": 5,
+    "combo": 5,
+    "maxChain": 5,
+    "dfire": 3.49,
+    "items": 0
+   }
+  },
+  {
+   "id": "D1c",
+   "name": "首串保底一刀后整串消失（无余料）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "items": 0
+   }
+  },
+  {
+   "id": "D1d",
+   "name": "首串保底后 460ms：无追加漏切/歪刀（miss=0、skew=0、目标不残留）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "stats": {
+     "good": 5,
+     "skew": 0,
+     "miss": 0
+    },
+    "items": 0
+   }
+  },
+  {
+   "id": "D1e",
+   "name": "首串保底边界：横划最上第0节(y+6)同样切完5节 → 串切×5、102、整串消失",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "good": 5,
+    "maxChain": 5,
+    "ds": 102,
+    "items": 0,
+    "stats": {
+     "skew": 0,
+     "miss": 0
+    }
+   }
+  },
+  {
+   "id": "D1f",
+   "name": "首串保底边界：横划最下第4节(y+58)同样切完5节 → 串切×5、102、整串消失",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "good": 5,
+    "maxChain": 5,
+    "ds": 102,
+    "items": 0,
+    "stats": {
+     "skew": 0,
+     "miss": 0
+    }
+   }
+  },
+  {
+   "id": "D2",
+   "name": "非保底香肠同刀切1节(+10)：剩余落出只算 1 次漏切 -0.7，不追加歪刀",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "stats": {
+     "combo": 0,
+     "maxCombo": 1,
+     "mult": 1,
+     "fire": 7.576830000000007,
+     "flowUntil": 0,
+     "sprint": false,
+     "good": 1,
+     "skew": 0,
+     "miss": 1,
+     "maxChain": 1,
+     "cuts": 1,
+     "cutCounts": {
+      "sausage": 1
+     },
+     "fx": {
+      "particles": 6,
+      "pops": 3
+     }
+    },
+    "score": 10,
+    "dfire": -0.715,
+    "dt": 0.43
+   }
+  },
+  {
+   "id": "D3",
+   "name": "非保底香肠同刀切2节：good=2、无串切(仅20分)、剩余落出仅1次漏切",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "good": 2,
+    "maxChain": 2,
+    "ds": 20,
+    "missAfter": 1,
+    "skew": 0
+   }
+  },
+  {
+   "id": "D4",
+   "name": "香肠串同刀竖切 5 节：串切×5、+50 固定奖、总计 102 分、目标消失",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "ds": 102,
+    "good": 5,
+    "maxChain": 5,
+    "combo": 5,
+    "items": 0,
+    "dfire": 2
+   }
+  },
+  {
+   "id": "D5",
+   "name": "香肠串歪刀：+5、灶火-0.5、目标消失、不追加漏切",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "ds": 5,
+    "dfire": -0.508,
+    "stats": {
+     "combo": 0,
+     "maxCombo": 0,
+     "mult": 1,
+     "fire": 7.490083333333336,
+     "flowUntil": 0,
+     "sprint": false,
+     "good": 0,
+     "skew": 1,
+     "miss": 0,
+     "maxChain": 0,
+     "cuts": 0,
+     "cutCounts": {},
+     "fx": {
+      "particles": 4,
+      "pops": 1
+     }
+    },
+    "items": 0,
+    "missLater": 0
+   }
+  },
+  {
+   "id": "D6",
+   "name": "非保底香肠同刀切3节即串切：+50、剩余2节 chainExempt、落出免漏切",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "good": 3,
+    "maxChain": 3,
+    "ds": 80,
+    "remaining": 2,
+    "chainExempt": true,
+    "missAfter": 0
+   }
+  },
+  {
+   "id": "D7",
+   "name": "香肠已切空的中段再划过：不判歪刀、不得分、剩余4节仍在",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "mid": {
+     "good": 1,
+     "skew": 0
+    },
+    "after": {
+     "good": 1,
+     "skew": 0,
+     "miss": 0
+    },
+    "score": 10,
+    "remaining": 4
+   }
+  },
+  {
+   "id": "E1",
+   "name": "20 连击触发一刀流：20 刀累计 536 分、flowUntil≈+3s、灶火封顶10",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "combo": 20,
+    "score": 536,
+    "flowIn": 2.84,
+    "fire": 9.99,
+    "maxCombo": 20
+   }
+  },
+  {
+   "id": "E1b",
+   "name": "一刀流期间得分 ×1.5（20×1.8×1.5=54）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "ds": 54,
+    "combo": 21,
+    "mult": 1.8
+   }
+  },
+  {
+   "id": "E1c",
+   "name": "一刀流期间下落速度×0.72（普通 vs 一刀流同阶段实测比值 0.64–0.80）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "normalPxPerSec": 69.1,
+    "flowPxPerSec": 49.9,
+    "ratio": 0.723,
+    "expected": 0.72
+   }
+  },
+  {
+   "id": "E1d",
+   "name": "一刀流结束后（>3s）倍率回落为 20×1.8=36",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "ds": 36,
+    "combo": 21,
+    "mult": 1.8
+   }
+  },
+  {
+   "id": "E2",
+   "name": "78s 收摊冲刺：得分×1.25（20→25）、stats.sprint=true",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "ds": 25,
+    "sprint": true,
+    "time": 78.61
+   }
+  },
+  {
+   "id": "E3",
+   "name": "冲刺+一刀流叠乘：20×1.8×1.5×1.25=67.5→68；冲刺段20连击累计 670",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "sprint20Score": 670,
+    "nextGain": 68,
+    "sprint": true,
+    "flowIn": 2.76
+   }
+  },
+  {
+   "id": "F1",
+   "name": "暂停按钮：进入暂停、时间/目标位置冻结（无时间流逝）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "paused": true,
+    "timeFrozen": true,
+    "yFrozen": true
+   }
+  },
+  {
+   "id": "F2",
+   "name": "暂停中：点空白不恢复、滑动不切/不产生刀光/不改分",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "pausedAfterTap": true,
+    "pausedAfterSwipe": true,
+    "score": 0,
+    "good": 0
+   }
+  },
+  {
+   "id": "F3",
+   "name": "点「继续」恢复：时间继续走、无时间跳跃惩罚、暂停期间不计时",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "paused": false,
+    "dtAfterResume": 0.38,
+    "timeSincePauseStart": 0.45
+   }
+  },
+  {
+   "id": "F4",
+   "name": "暂停热区≥44×44：点视觉按钮外沿(220,4)仍暂停",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "paused": true
+   }
+  },
+  {
+   "id": "F5",
+   "name": "暂停热区外(205,22)/(250,48)不误触发暂停",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "afterX205": false,
+    "afterY48": false
+   }
+  },
+  {
+   "id": "F6",
+   "name": "失焦(blur)自动暂停：时间冻结且不会自动恢复",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "paused": true,
+    "stillPausedAfter420ms": true,
+    "timeFrozen": true
+   }
+  },
+  {
+   "id": "F6b",
+   "name": "自动暂停后点「继续」才恢复（无自动恢复）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "paused": false,
+    "dt": 0.32
+   }
+  },
+  {
+   "id": "F7",
+   "name": "切后台(visibilitychange hidden)自动暂停且冻结时间",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "paused": true,
+    "frozen": true
+   }
+  },
+  {
+   "id": "G1",
+   "name": "1500 分结算：B档腊味熟手、离 A 档差 1300 分、新纪录入 best",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "grade": "B",
+    "name": "腊味熟手",
+    "gap": "离 A 档「掌刀师傅」还差 1300 分",
+    "isNew": true,
+    "best": 1500
+   }
+  },
+  {
+   "id": "G2",
+   "name": "结算页滑动不切/不改结果/不误触",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "state": "result",
+    "score": 1500
+   }
+  },
+  {
+   "id": "G3",
+   "name": "结算页「再来一刀」：1 次点击即重开（score=0、combo=0、灶火8、time<0.3、延迟≤120ms）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "state": "play",
+    "score": 0,
+    "fire": 8,
+    "time": 0,
+    "oneTapLatencyMs": 1
+   }
+  },
+  {
+   "id": "G4",
+   "name": "评级边界 S≥4500 / A≥2800 / B≥1000 / C，且各档「离下一档差 N 分」正确",
+   "status": "PASS",
+   "sev": null,
+   "evidence": [
+    {
+     "score": 0,
+     "grade": "C",
+     "name": "学徒",
+     "gap": "离 B 档「腊味熟手」还差 1000 分",
+     "ext": false
+    },
+    {
+     "score": 999,
+     "grade": "C",
+     "name": "学徒",
+     "gap": "离 B 档「腊味熟手」还差 1 分",
+     "ext": false
+    },
+    {
+     "score": 1000,
+     "grade": "B",
+     "name": "腊味熟手",
+     "gap": "离 A 档「掌刀师傅」还差 1800 分",
+     "ext": false
+    },
+    {
+     "score": 2799,
+     "grade": "B",
+     "name": "腊味熟手",
+     "gap": "离 A 档「掌刀师傅」还差 1 分",
+     "ext": false
+    },
+    {
+     "score": 2800,
+     "grade": "A",
+     "name": "掌刀师傅",
+     "gap": "离 S 档「川味一刀」还差 1700 分",
+     "ext": false
+    },
+    {
+     "score": 4499,
+     "grade": "A",
+     "name": "掌刀师傅",
+     "gap": "离 S 档「川味一刀」还差 1 分",
+     "ext": false
+    },
+    {
+     "score": 4500,
+     "grade": "S",
+     "name": "川味一刀",
+     "gap": "已封刀 · 川味一刀",
+     "ext": false
+    },
+    {
+     "score": 9999,
+     "grade": "S",
+     "name": "川味一刀",
+     "gap": "已封刀 · 川味一刀",
+     "ext": false
+    }
+   ]
+  },
+  {
+   "id": "G5",
+   "name": "灶火自然耗尽：熄火打烊印章 + 评级C学徒 + 分数离A档差1600分 + 正刀率显示—(null)",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "extinguished": true,
+    "grade": "C",
+    "name": "学徒",
+    "gap": "分数离 A 档「掌刀师傅」还差 1600 分",
+    "score": 1200,
+    "accuracy": null
+   }
+  },
+  {
+   "id": "G6",
+   "name": "歪刀把灶火打到 0：熄火打烊 + 评级C学徒 + 分数离A档差1290分",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "state": "result",
+    "extinguished": true,
+    "grade": "C",
+    "name": "学徒",
+    "score": 1510,
+    "gap": "分数离 A 档「掌刀师傅」还差 1290 分"
+   }
+  },
+  {
+   "id": "G6b",
+   "name": "把灶火打到 0 的那一刀不抛未捕获异常（onMove 空 stroke 保护）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "newExceptions": []
+   }
+  },
+  {
+   "id": "G7",
+   "name": "漏切把灶火打到 0：熄火打烊 + 评级C学徒 + 分数离A档差1300分",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "state": "result",
+    "extinguished": true,
+    "grade": "C",
+    "name": "学徒",
+    "score": 1500,
+    "gap": "分数离 A 档「掌刀师傅」还差 1300 分"
+   }
+  },
+  {
+   "id": "G9",
+   "name": "高分熄火(5000分)：强制C档 + gap「分数已达 A 档线 · 熄火定级 C」且不显示跨档",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "extinguished": true,
+    "grade": "C",
+    "gap": "分数已达 A 档线 · 熄火定级 C",
+    "score": 5000
+   }
+  },
+  {
+   "id": "G8",
+   "name": "结算页「回标题」可点击并回到标题页",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "state": "title"
+   }
+  },
+  {
+   "id": "H1",
+   "name": "全部可点按钮热区 ≥44×44 逻辑px",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "rects": [
+     {
+      "k": "start",
+      "w": 206,
+      "h": 76,
+      "ok": true
+     },
+     {
+      "k": "restart",
+      "w": 210,
+      "h": 76,
+      "ok": true
+     },
+     {
+      "k": "toTitle",
+      "w": 118,
+      "h": 46,
+      "ok": true
+     },
+     {
+      "k": "soundTitle",
+      "w": 48,
+      "h": 48,
+      "ok": true
+     },
+     {
+      "k": "pause",
+      "w": 44,
+      "h": 44,
+      "ok": true
+     },
+     {
+      "k": "resume",
+      "w": 178,
+      "h": 72,
+      "ok": true
+     },
+     {
+      "k": "soundPause",
+      "w": 48,
+      "h": 48,
+      "ok": true
+     }
+    ],
+    "bad": []
+   }
+  },
+  {
+   "id": "H2",
+   "name": "底部 40px 拇指安全区(440–480)内无交互按钮",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "bottomZone": []
+   }
+  },
+  {
+   "id": "H3",
+   "name": "开灶按钮热区边缘(36,322)可触发开局",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "state": "play"
+   }
+  },
+  {
+   "id": "H4",
+   "name": "音效开关：标题页点击切静音并写入 localStorage，刷新后保持",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "initialMuted": false,
+    "afterTap": true,
+    "storageKey": "1",
+    "afterReload": true
+   }
+  },
+  {
+   "id": "H5",
+   "name": "再次点击恢复音效并持久化（刷新后 muted=false）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "afterTap": false,
+    "afterReload": false,
+    "storage": "0"
+   }
+  },
+  {
+   "id": "H6",
+   "name": "暂停页音效开关：可切换静音且不误恢复/不误暂停",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "paused0": true,
+    "muted0": false,
+    "paused1": true,
+    "muted1": true
+   }
+  },
+  {
+   "id": "H7",
+   "name": "本机最高分：结算写入 localStorage 且刷新后保持（≥1500 来自 G1）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "beforeReload": "9999",
+    "after": {
+     "best": 9999,
+     "ls": "9999"
+    }
+   }
+  },
+  {
+   "id": "I1",
+   "name": "起手在 HUD 区(y<64)滑到落刀带高度横扫：不产生刀光、不切、不得分",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "score": 0,
+    "good": 0,
+    "skew": 0,
+    "items": 1
+   }
+  },
+  {
+   "id": "I2",
+   "name": "同一目标起手在玩法区(y≥72)横扫落刀带：正刀得分",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "good": 1,
+    "score": 20
+   }
+  },
+  {
+   "id": "I3",
+   "name": "不切时同屏目标数上限为 3（自然刷怪 15s 不操作观察）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "maxIdle": 3,
+    "samples": 74,
+    "inGameTime": 15.1,
+    "misses": 6,
+    "itemsAtEnd": 2
+   }
+  },
+  {
+   "id": "J1",
+   "name": "触摸事件路径：touchStart/touchEnd 点「开灶」可开局",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "state": "play"
+   }
+  },
+  {
+   "id": "J2",
+   "name": "触摸滑动切首件：正刀 +20、good=1",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "good": 1,
+    "score": 20,
+    "combo": 1
+   }
+  },
+  {
+   "id": "K1",
+   "name": "视口 360×780 竖屏：连续缩放铺满一个方向（期望 360.0×640.0）、完整可见、不溢出、不滚动",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "canvas": "360.0×640.0 @(0.0,70.0)",
+    "expect": "360.0×640.0",
+    "scale": 1.333,
+    "fitW": "100%",
+    "fitH": "82.1%",
+    "scroll": "360×780",
+    "pauseHitPx": 58.7,
+    "minFontCssPx": 10.7
+   }
+  },
+  {
+   "id": "K2",
+   "name": "视口 270×480 竖屏：连续缩放铺满一个方向（期望 270.0×480.0）、完整可见、不溢出、不滚动",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "canvas": "270.0×480.0 @(0.0,0.0)",
+    "expect": "270.0×480.0",
+    "scale": 1,
+    "fitW": "100%",
+    "fitH": "100%",
+    "scroll": "270×480",
+    "pauseHitPx": 44,
+    "minFontCssPx": 8
+   }
+  },
+  {
+   "id": "K3",
+   "name": "视口 390×844 竖屏：连续缩放铺满一个方向（期望 390.0×693.3）、完整可见、不溢出、不滚动",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "canvas": "390.0×693.3 @(0.0,75.3)",
+    "expect": "390.0×693.3",
+    "scale": 1.444,
+    "fitW": "100%",
+    "fitH": "82.1%",
+    "scroll": "390×844",
+    "pauseHitPx": 63.5,
+    "minFontCssPx": 11.6
+   }
+  },
+  {
+   "id": "K4",
+   "name": "视口 360×800 竖屏：连续缩放铺满一个方向（期望 360.0×640.0）、完整可见、不溢出、不滚动",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "canvas": "360.0×640.0 @(0.0,80.0)",
+    "expect": "360.0×640.0",
+    "scale": 1.333,
+    "fitW": "100%",
+    "fitH": "80%",
+    "scroll": "360×800",
+    "pauseHitPx": 58.7,
+    "minFontCssPx": 10.7
+   }
+  },
+  {
+   "id": "K5",
+   "name": "NOTE",
+   "status": "NOTE",
+   "evidence": "连续缩放 v2 实测：[{\"vp\":\"360x780\",\"canvas\":\"360.0×640.0\",\"scale\":1.333,\"fitW\":\"100%\",\"fitH\":\"82.1%\",\"pauseHitPx\":58.7,\"minFontCssPx\":10.7},{\"vp\":\"270x480\",\"canvas\":\"270.0×480.0\",\"scale\":1,\"fitW\":\"100%\",\"fitH\":\"100%\",\"pauseHitPx\":44,\"minFontCssPx\":8},{\"vp\":\"390x844\",\"canvas\":\"390.0×693.3\",\"scale\":1.444,\"fitW\":\"100%\",\"fitH\":\"82.1%\",\"pauseHitPx\":63.5,\"minFontCssPx\":11.6},{\"vp\":\"360x800\",\"canvas\":\"360.0×640.0\",\"scale\":1.333,\"fitW\":\"100%\",\"fitH\":\"80%\",\"pauseHitPx\":58.7,\"minFontCssPx\":10.7}]"
+  },
+  {
+   "id": "L0",
+   "name": "NOTE",
+   "status": "NOTE",
+   "evidence": "90s 实时真玩：墙钟 93.6s，poll=2413，状态=result"
+  },
+  {
+   "id": "L1",
+   "name": "完整 90 秒一局正常走完并进入结算（实时时钟）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "state": "result",
+    "inGameTime": 90,
+    "wallSec": "93.6",
+    "score": 2802,
+    "grade": "A",
+    "gradeName": "掌刀师傅",
+    "gap": "离 S 档「川味一刀」还差 1698 分",
+    "maxCombo": 17,
+    "maxChain": 5,
+    "accuracy": 80,
+    "cuts": 106,
+    "icons": [
+     "leg",
+     "ribs",
+     "tail",
+     "head",
+     "fish",
+     "chicken",
+     "duck",
+     "goose",
+     "sausage"
+    ]
+   }
+  },
+  {
+   "id": "L2",
+   "name": "对局中同屏目标 ≤3 组（实时采样）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "maxOnScreen": 1,
+    "note": "机器人秒切目标，另见 I3 不切 15s 观察 max=3"
+   }
+  },
+  {
+   "id": "L3",
+   "name": "首局 10 秒内出现首次成功反馈（首刀时刻）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "firstCutInGameTime": 1.25,
+    "firstCutWallSec": 1.26
+   }
+  },
+  {
+   "id": "L4",
+   "name": "「最长无反馈等待≤1.2s」（以得分/连击/失误变化为反馈事件，间隔实测）",
+   "status": "FAIL",
+   "sev": "P2",
+   "evidence": {
+    "maxGapAllSec": 1.63,
+    "atGameTime": 21.57,
+    "maxGapFirst10s": 1.4,
+    "atGameTime10": 3.89,
+    "gapsInFirst11s": [
+     1.21,
+     1.36,
+     1.28,
+     1.4,
+     1.3,
+     1.3,
+     1.35,
+     1.36
+    ],
+    "allGapsOver1_2": [
+     {
+      "g": 1.21,
+      "at": 0.03
+     },
+     {
+      "g": 1.36,
+      "at": 1.25
+     },
+     {
+      "g": 1.28,
+      "at": 2.61
+     },
+     {
+      "g": 1.4,
+      "at": 3.89
+     },
+     {
+      "g": 1.3,
+      "at": 5.28
+     },
+     {
+      "g": 1.3,
+      "at": 6.58
+     },
+     {
+      "g": 1.35,
+      "at": 7.87
+     },
+     {
+      "g": 1.36,
+      "at": 9.22
+     },
+     {
+      "g": 1.28,
+      "at": 10.58
+     },
+     {
+      "g": 1.45,
+      "at": 12.65
+     },
+     {
+      "g": 1.25,
+      "at": 14.09
+     },
+     {
+      "g": 1.63,
+      "at": 21.57
+     },
+     {
+      "g": 1.47,
+      "at": 29.42
+     },
+     {
+      "g": 1.24,
+      "at": 33.54
+     }
+    ]
+   }
+  },
+  {
+   "id": "L5",
+   "name": "实测：香肠串切与 78s 冲刺 在本局自然触发",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "sprintSeen": true,
+    "maxChain": 5,
+    "chainCount": 0
+   }
+  },
+  {
+   "id": "L5b",
+   "name": "实测：一刀流在 90s 机器人局自然触发（连击达 20）",
+   "status": "FAIL",
+   "sev": "P2",
+   "evidence": {
+    "flowSeen": false,
+    "maxCombo": 17,
+    "misses": 0,
+    "skews": 26,
+    "note": "受控 20 连击机制验证见 E1；此处反映自然对局可达性"
+   }
+  },
+  {
+   "id": "L6",
+   "name": "有效操作率：机器人滑刀无效（未引起任何判定）比例 ≤10%",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "strokes": 96,
+    "wasted": 0,
+    "rate": 0
+   }
+  },
+  {
+   "id": "L7",
+   "name": "NOTE",
+   "status": "NOTE",
+   "evidence": "空窗（无任何可切目标，游戏内秒）：最长 1.40s @约21.6s；本局最低灶火 7.96；被切种类 leg,ribs,fish,sausage,chicken,duck,goose,tail,head"
+  },
+  {
+   "id": "L8",
+   "name": "完整一局结算页「再来一刀」1 次点击重开（score=0、time<0.3、延迟≤120ms）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "state": "play",
+    "score": 0,
+    "time": 0,
+    "latencyMs": 2
+   }
+  },
+  {
+   "id": "M1",
+   "name": "串切×5且同帧连击10：三类弹字分槽（连击 102 / 串切 148 / 本刀 171）出现且互不重叠（v2 修复）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "comboAfterLegs": 9,
+    "maxChain": 5,
+    "boxes": [
+     {
+      "text": "5 连击",
+      "x": 138,
+      "y": 92.7,
+      "fs": 19,
+      "w": 55.4
+     },
+     {
+      "text": "10 连击!",
+      "x": 135,
+      "y": 98.2,
+      "fs": 28.2,
+      "w": 109.2
+     },
+     {
+      "text": "串切 ×5! +50",
+      "x": 135,
+      "y": 145.9,
+      "fs": 27.3,
+      "w": 172.4
+     },
+     {
+      "text": "本刀 +120",
+      "x": 137,
+      "y": 167.8,
+      "fs": 12.6,
+      "w": 62.1
+     }
+    ],
+    "roleOverlaps": [],
+    "allPairs": [
+     {
+      "a": "5 连击",
+      "b": "10 连击!",
+      "ox": 55.4,
+      "oy": 18.1
+     }
+    ],
+    "frameSamples": 20
+   }
+  },
+  {
+   "id": "M1b",
+   "name": "连续连击里程碑（5→10）在 0.8s 内复用同一 COMBO 槽位时：旧弹字应被清除/错开而不叠压（v2 残留 P2）",
+   "status": "FAIL",
+   "sev": "P2",
+   "evidence": {
+    "comboMilestoneOverlaps": [
+     {
+      "a": "5 连击",
+      "b": "10 连击!",
+      "ox": 55.4,
+      "oy": 18.1
+     }
+    ],
+    "note": "旧「5 连击」弹字 life 0.8s 未随新里程碑清除；本复现中 5 连击弹字残留约 0.4s 与新「10 连击!」叠压；串切主文案不受影响"
+   }
+  },
+  {
+   "id": "M2",
+   "name": "串切时不再逐节弹 +10/+14（只保留汇总「本刀 +N」）",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "strayPlusInChainArea": []
+   }
+  },
+  {
+   "id": "N1",
+   "name": "整轮验收 console 无 error、无未捕获异常",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "consoleErrors": [],
+    "exceptions": [],
+    "consoleTotal": 0,
+    "sample": []
+   }
+  },
+  {
+   "id": "N2",
+   "name": "全程无外部网络请求失败/外链加载",
+   "status": "PASS",
+   "sev": null,
+   "evidence": {
+    "failedReqs": 0
+   }
+  }
+ ]
+}

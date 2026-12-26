@@ -1,0 +1,859 @@
+{
+  "when": "2026-12-26T04:56:30.574Z",
+  "sizeBytes": 2623514,
+  "passed": 170,
+  "total": 170,
+  "failures": [],
+  "results": [
+    {
+      "name": "S1 单文件无外链资源标签/无 script src",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S2 单文件 HTML 无 http(s) 外链",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S3 内嵌 data:audio/mpeg（BGM+SFX）与 data:image/png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S4 内嵌真实谱面（157 音符，非占位）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S5 体积 ≤4 MiB",
+      "ok": true,
+      "detail": "2.50 MiB"
+    },
+    {
+      "name": "S6 构建产物内嵌全部 77 图（含九大碗拼盘/9 碗 + Anim/op_marks/炫彩 VFX/HD 2×）与 15 个 SFX",
+      "ok": true,
+      "detail": "png=77 jiu=10/10 vfx=10/10 anim=5/5"
+    },
+    {
+      "name": "S7 源码中无 6–7px 承载信息的文本（调试面板 L4 除外）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S8 HUD 含「年味值」标签与深色底衬",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A1 首次加载为 title 且 best 为空",
+      "ok": true,
+      "detail": "best=null"
+    },
+    {
+      "name": "A2 谱面为真实 beatmap（157 音符/理论满分 192525）",
+      "ok": true,
+      "detail": "{\"notes\":157,\"chop\":127,\"hold\":12,\"flip\":18,\"cells\":15,\"judgments\":184,\"comboEvents\":169,\"refMax\":192525,\"thresholds\":{\"S\":173270,\"A\":150170,\"Bp\":127070,\"B\":96260},\"theoreticalExact\":192525}"
+    },
+    {
+      "name": "A3 阈值 S173270/A150170/B+127070/B96260",
+      "ok": true,
+      "detail": "{\"S\":173270,\"A\":150170,\"Bp\":127070,\"B\":96260}"
+    },
+    {
+      "name": "A4 素材齐全（missing=[]）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5 标题页点击→音频解锁+解码→playing",
+      "ok": true,
+      "detail": "decode=214ms dur=84.375s sfx=15/15 missing="
+    },
+    {
+      "name": "A6 音频 84.375s、15 个 SFX 全部加载、时钟模式 audio",
+      "ok": true,
+      "detail": "84.375s loaded=15 mode=audio"
+    },
+    {
+      "name": "B1 非首局（lw_v2_played=1）firstRun=false",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B2 标题页无外链请求",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B3 标题静音按钮：不开始游戏、muted=true、写入 lw_v2_muted",
+      "ok": true,
+      "detail": "state=title muted=true"
+    },
+    {
+      "name": "B4 再次点击取消静音并持久化 \"0\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B5 点击开灶进入 playing、音频时钟、SFX 全到",
+      "ok": true,
+      "detail": "decode=207ms sfx=15 missing="
+    },
+    {
+      "name": "B6 判定窗常数 50/95/140、漏判 150、滑动 30px/350ms",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B6b 炫彩 VFX（14 套）+ 循环动画/操作标记 + 九大碗拼盘/9 碗全部加载",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B7 暂停热区点击→paused（manual），音频停止",
+      "ok": true,
+      "detail": "paused/manual"
+    },
+    {
+      "name": "B8 暂停期间歌曲时间冻结",
+      "ok": true,
+      "detail": "Δ=0.00ms"
+    },
+    {
+      "name": "B9 暂停遮罩手感校准 +10ms",
+      "ok": true,
+      "detail": "calib=10"
+    },
+    {
+      "name": "B10 校准 -10ms 回到 0",
+      "ok": true,
+      "detail": "calib=0"
+    },
+    {
+      "name": "B11 点击继续→resuming（0.5s 预备）",
+      "ok": true,
+      "detail": "resuming"
+    },
+    {
+      "name": "B12 0.5s 预备后恢复 playing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B13 恢复后歌曲时间继续推进（≥230ms/320ms）",
+      "ok": true,
+      "detail": "Δ=328ms"
+    },
+    {
+      "name": "A7 首局开灶 3.4s：0 判定（首音符 3.75s）",
+      "ok": true,
+      "detail": "t=3.46 judged=0"
+    },
+    {
+      "name": "B14 暂停遮罩「重新开始」→ playing 状态清零",
+      "ok": true,
+      "detail": "playing score=0 t=0.28"
+    },
+    {
+      "name": "B15 失焦（blur）自动暂停 reason=blur",
+      "ok": true,
+      "detail": "paused/blur"
+    },
+    {
+      "name": "B16 失焦暂停时间冻结",
+      "ok": true,
+      "detail": "Δ=0.00ms"
+    },
+    {
+      "name": "B17 失焦暂停后点击恢复 playing",
+      "ok": true,
+      "detail": "playing"
+    },
+    {
+      "name": "B18 切 ±50ms 内=天衣（+50 → 1000 分）",
+      "ok": true,
+      "detail": "{\"i\":0,\"d\":50,\"grade\":\"perfect\",\"state\":\"hit\",\"scoreGain\":1000,\"combo\":1,\"emptyGain\":0}"
+    },
+    {
+      "name": "B19 切 +51ms=巴适（700 分，连击 2）",
+      "ok": true,
+      "detail": "{\"i\":1,\"d\":51,\"grade\":\"great\",\"state\":\"hit\",\"scoreGain\":700,\"combo\":2,\"emptyGain\":0}"
+    },
+    {
+      "name": "B20 切 -95ms=巴适（700 分）",
+      "ok": true,
+      "detail": "{\"i\":2,\"d\":-95,\"grade\":\"great\",\"state\":\"hit\",\"scoreGain\":700,\"combo\":3,\"emptyGain\":0}"
+    },
+    {
+      "name": "B21 切 -140ms=要得（400 分）",
+      "ok": true,
+      "detail": "{\"i\":3,\"d\":-140,\"grade\":\"good\",\"state\":\"hit\",\"scoreGain\":400,\"combo\":4,\"emptyGain\":0}"
+    },
+    {
+      "name": "B22 切 -141ms 为空挥（不判、不罚、不加分）",
+      "ok": true,
+      "detail": "{\"i\":4,\"d\":-141,\"grade\":\"\",\"state\":\"pending\",\"scoreGain\":0,\"combo\":4,\"emptyGain\":1}"
+    },
+    {
+      "name": "B23 切 +141ms 为空挥（超窗不判）",
+      "ok": true,
+      "detail": "{\"i\":5,\"d\":141,\"grade\":\"\",\"state\":\"pending\",\"scoreGain\":0,\"combo\":4,\"emptyGain\":1}"
+    },
+    {
+      "name": "B24 切 +96ms=要得",
+      "ok": true,
+      "detail": "{\"i\":6,\"d\":96,\"grade\":\"good\",\"state\":\"hit\",\"scoreGain\":400,\"combo\":5,\"emptyGain\":0}"
+    },
+    {
+      "name": "B25 音符到 t+150ms 自动漏判：miss+1、灶火 -6、连击清零",
+      "ok": true,
+      "detail": "t=10.56 miss=1 hp=84 combo=0"
+    },
+    {
+      "name": "B26 漏判音效/阿椒 miss 不崩（sfx miss 计数>0）",
+      "ok": true,
+      "detail": "{\"count\":2,\"ui_tap\":3,\"hit_tianyi\":1,\"hit_bashi\":2,\"hit_yaode\":2,\"miss\":1}"
+    },
+    {
+      "name": "B27 灶火加成：天衣 +2 / 巴适 +1 / 要得 +0",
+      "ok": true,
+      "detail": "{\"holdIdx\":[16,28],\"afterPerfect\":92,\"afterGreat\":91,\"afterGood\":90,\"afterPerfectTail\":93,\"afterTailMiss\":88}"
+    },
+    {
+      "name": "B28 长按头判+尾判（巴适）：90→+2头+1尾=93；提前松手尾漏：90→+2头-4尾=88",
+      "ok": true,
+      "detail": "{\"holdIdx\":[16,28],\"afterPerfect\":92,\"afterGreat\":91,\"afterGood\":90,\"afterPerfectTail\":93,\"afterTailMiss\":88}"
+    },
+    {
+      "name": "B29 谱面第 1 个长按 = 香肠串 lane2 t=13125ms dur=2拍 cells=1",
+      "ok": true,
+      "detail": "{\"i\":16,\"id\":\"n017\",\"t\":13125,\"beat\":28,\"type\":\"hold\",\"item\":\"sausage\",\"lane\":2,\"end\":14062.5,\"cells\":1,\"state\":\"pending\",\"result\":\"\",\"headGrade\":\"\",\"tailGrade\":\"\",\"deltaHead\":0,\"tailDelta\":0}"
+    },
+    {
+      "name": "B30 长按头判命中→进入 ACTIVE_HOLD（油带状态）",
+      "ok": true,
+      "detail": "{\"index\":16,\"cellsDone\":0,\"cells\":1,\"endMs\":14062.5,\"state\":\"holding\"}"
+    },
+    {
+      "name": "A8 首局保底：开灶 4 音符自动天衣（Δ=0）",
+      "ok": true,
+      "detail": "P4 M0 deltas=0,0,0,0 score=4000"
+    },
+    {
+      "name": "A9 保底得分 4000（4×1000××1.00）、连击 4、灶火满",
+      "ok": true,
+      "detail": "score=4000 combo=4 hp=100"
+    },
+    {
+      "name": "A10 首局结算前 lw_v2_played 尚未写入",
+      "ok": true,
+      "detail": "played=false"
+    },
+    {
+      "name": "B31 长按：持续分 cells=1、尾判命中（天衣或巴适）、连击 2",
+      "ok": true,
+      "detail": "judge={\"perfect\":2,\"great\":0,\"good\":0,\"miss\":0,\"tianyi\":2,\"bashi\":0,\"yaode\":0,\"loule\":0,\"cells\":1,\"empty\":0,\"judged\":2} combo=2 score=1750 deltas=9.7,21.6"
+    },
+    {
+      "name": "B32 长按头判+持续分+尾判得分=1750（全完美）或 1570（尾巴适）",
+      "ok": true,
+      "detail": "score=1750 deltas=9.7,21.6"
+    },
+    {
+      "name": "B33 长按提前松手（>140ms）→ 尾漏：miss+1、灶火 100-4=96、连击 0",
+      "ok": true,
+      "detail": "judge={\"perfect\":1,\"great\":0,\"good\":0,\"miss\":1,\"tianyi\":1,\"bashi\":0,\"yaode\":0,\"loule\":1,\"cells\":0,\"empty\":0,\"judged\":2} hp=96 combo=0"
+    },
+    {
+      "name": "B34 长按超尾+140ms 自动收尾为要得（+240，不罚）",
+      "ok": true,
+      "detail": "judge={\"perfect\":1,\"great\":0,\"good\":1,\"miss\":0,\"tianyi\":1,\"bashi\":0,\"yaode\":1,\"loule\":0,\"cells\":1,\"empty\":0,\"judged\":2} combo=2 score=1390"
+    },
+    {
+      "name": "B35 谱面翻面音符：鸡(15.469s)/鸭(16.406s)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B36 滑动（pointerdown 起 ≤350ms 位移≥30px）→ 以 pointerdown 时刻判定命中",
+      "ok": true,
+      "detail": "judge={\"perfect\":1,\"great\":0,\"good\":0,\"miss\":0,\"tianyi\":1,\"bashi\":0,\"yaode\":0,\"loule\":0,\"cells\":0,\"empty\":0,\"judged\":1} score=1000 deltas=11.1"
+    },
+    {
+      "name": "B37 翻面 δ 由按下时刻决定（|Δ|≤50 天衣）",
+      "ok": true,
+      "detail": "delta=11.1"
+    },
+    {
+      "name": "B38 翻面音符上点按（位移<30px）不误判、不罚",
+      "ok": true,
+      "detail": "judge={\"perfect\":0,\"great\":0,\"good\":0,\"miss\":0,\"tianyi\":0,\"bashi\":0,\"yaode\":0,\"loule\":0,\"cells\":0,\"empty\":0,\"judged\":0}"
+    },
+    {
+      "name": "B39 点按后音符继续下落并自动漏判（miss=1）",
+      "ok": true,
+      "detail": "judge={\"perfect\":0,\"great\":0,\"good\":0,\"miss\":1,\"tianyi\":0,\"bashi\":0,\"yaode\":0,\"loule\":1,\"cells\":0,\"empty\":0,\"judged\":1} t=16.88"
+    },
+    {
+      "name": "B40 位移不足 30px 丢弃 / 超过 350ms 丢弃（不判不罚，音符仍待判）",
+      "ok": true,
+      "detail": "{\"shortMove\":{\"ok\":true,\"state\":\"pending\",\"result\":\"\",\"headGrade\":\"\",\"tailGrade\":\"\",\"deltaHead\":0,\"tailDelta\":0},\"judgeShort\":{\"perfect\":0,\"great\":0,\"good\":0,\"miss\":0,\"tianyi\":0,\"bashi\":0,\"yaode\":0,\"loule\":0,\"cells\":0,\"empty\":0,\"judged\":0},\"slow\":{\"ok\":true,\"state\":\"pending\",\"result\":\"\",\"headGrade\":\"\",\"tailGrade\":\"\",\"deltaHead\":0,\"tailDelta\":0},\"judge\":{\"perfect\":0,\"great\":0,\"good\":0,\"miss\":0,\"tianyi\":0,\"bashi\":0,\"yaode\":0,\"loule\":0,\"cells\":0,\"empty\":0,\"judged\":0}}"
+    },
+    {
+      "name": "B41 连击倍率 6 档（0-9×1.00/10-24×1.05/25-49×1.10/50-99×1.15/100-149×1.20/≥150×1.30）",
+      "ok": true,
+      "detail": "distinct=1.00,1.05,1.10,1.15,1.20,1.30 mm=[]"
+    },
+    {
+      "name": "B42 全谱 157 音符 + 12 长按尾判 = 连击 169、四档共 169 次判定、无 miss",
+      "ok": true,
+      "detail": "{\"combo\":169,\"maxCombo\":169,\"judge\":{\"perfect\":169,\"great\":0,\"good\":0,\"miss\":0,\"tianyi\":169,\"bashi\":0,\"yaode\":0,\"loule\":0,\"cells\":0,\"empty\":0,\"judged\":169},\"score\":189930,\"mult\":1.3,\"seen\":{\"0\":1,\"1\":1,\"2\":1,\"3\":1,\"4\":1,\"5\":1,\"6\":1,\"7\":1,\"8\":1,\"9\":1,\"10\":1.05,\"11\":1.05,\"12\":1.05,\"13\":1.05,\"14\":1.05,\"15\":1.05,\"16\":1.05,\"18\":1.05,\"19\":1.05,\"20\":1.05,\"21\":1.05,\"22\":1.05,\"23\":1.05,\"24\":1.05,\"25\":1.1,\"26\":1.1,\"27\":1.1,\"28\":1.1,\"29\":1.1,\"31\":1.1,\"32\":1.1,\"34\":1.1,\"35\":1.1,\"36\":1.1,\"37\":1.1,\"38\":1.1,\"39\":1.1,\"40\":1.1,\"42\":1.1,\"43\":1.1,\"44\":1.1,\"45\":1.1,\"46\":1.1,\"47\":1.1,\"48\":1.1,\"50\":1.15,\"51\":1.15,\"52\":1.15,\"53\":1.15,\"54\":1.15,\"55\":1.15,\"56\":1.15,\"57\":1.15,\"58\":1.15,\"59\":1.15,\"60\":1.15,\"62\":1.15,\"63\":1.15,\"64\":1.15,\"65\":1.15,\"66\":1.15,\"67\":1.15,\"68\":1.15,\"69\":1.15,\"70\":1.15,\"71\":1.15,\"72\":1.15,\"73\":1.15,\"74\":1.15,\"75\":1.15,\"76\":1.15,\"77\":1.15,\"78\":1.15,\"79\":1.15,\"80\":1.15,\"82\":1.15,\"83\":1.15,\"84\":1.15,\"85\":1.15,\"86\":1.15,\"87\":1.15,\"88\":1.15,\"89\":1.15,\"90\":1.15,\"91\":1.15,\"92\":1.15,\"94\":1.15,\"95\":1.15,\"96\":1.15,\"97\":1.15,\"98\":1.15,\"99\":1.15,\"100\":1.2,\"101\":1.2,\"103\":1.2,\"104\":1.2,\"105\":1.2,\"106\":1.2,\"107\":1.2,\"108\":1.2,\"109\":1.2,\"110\":1.2,\"111\":1.2,\"112\":1.2,\"113\":1.2,\"114\":1.2,\"115\":1.2,\"116\":1.2,\"117\":1.2,\"118\":1.2,\"119\":1.2,\"120\":1.2,\"121\":1.2,\"122\":1.2,\"123\":1.2,\"124\":1.2,\"125\":1.2,\"126\":1.2,\"127\":1.2,\"128\":1.2,\"129\":1.2,\"131\":1.2,\"132\":1.2,\"133\":1.2,\"134\":1.2,\"135\":1.2,\"136\":1.2,\"137\":1.2,\"138\":1.2,\"139\":1.2,\"140\":1.2,\"142\":1.2,\"143\":1.2,\"144\":1.2,\"145\":1.2,\"146\":1.2,\"147\":1.2,\"148\":1.2,\"149\":1.2,\"150\":1.3,\"151\":1.3,\"152\":1.3,\"153\":1.3,\"154\":1.3,\"155\":1.3,\"156\":1.3,\"157\":1.3,\"158\":1.3,\"159\":1.3,\"160\":1.3,\"161\":1.3,\"162\":1.3,\"164\":1.3,\"165\":1.3,\"166\":1.3,\"167\":1.3,\"168\":1.3}}"
+    },
+    {
+      "name": "B43 全谱全完美（缺持续分）得分达 S 线（≥173270）",
+      "ok": true,
+      "detail": "score=189930"
+    },
+    {
+      "name": "B44 结算：S 评级 + 副标题 + 达成率 + 无下一档 + 理论满分",
+      "ok": true,
+      "detail": "{\"score\":189930,\"scoreExact\":189930,\"grade\":\"S\",\"gradeColor\":\"#ffe27a\",\"subtitle\":\"灶火纯青 · 九大碗开席！\",\"subtitle2\":\"\",\"maxCombo\":169,\"perfect\":169,\"great\":0,\"good\":0,\"miss\":0,\"acc\":99,\"r\":0.9865212310089598,\"next\":null,\"diff\":0,\"isNew\":true,\"prevBest\":null,\"best\":{\"score\":189930,\"grade\":\"S\",\"maxCombo\":169,\"acc\":99},\"hasBest\":true,\"hp\":100,\"hpTier\":\"旺火\",\"stoveOut\":false,\"firstRun\":false,\"calibMs\":0,\"refMax\":192525,\"thresholds\":{\"S\":173270,\"A\":150170,\"Bp\":127070,\"B\":96260},\"cells\":0,\"empty\":0,\"judged\":169}"
+    },
+    {
+      "name": "B45 结算字段齐全（最高连击/四档/灶火终值/新纪录/本机最高）",
+      "ok": true,
+      "detail": "{\"maxCombo\":169,\"hp\":100,\"isNew\":true,\"best\":{\"score\":189930,\"grade\":\"S\",\"maxCombo\":169,\"acc\":99}}"
+    },
+    {
+      "name": "B46 结算页「回到标题」热区 → title",
+      "ok": true,
+      "detail": "title"
+    },
+    {
+      "name": "B47 评级 B+（B+ ≤ 分数 < A）：B+ 档位边界判定正确",
+      "ok": true,
+      "detail": "B+/有模有样 · 再练两把"
+    },
+    {
+      "name": "B48 离下一档：再拿 diff 年味值 → 升 A（向上取整到 10）",
+      "ok": true,
+      "detail": "score=127193 next=A diff=22980 expected=22980"
+    },
+    {
+      "name": "B49 结算 0.35s 防误触：立即点击不重开",
+      "ok": true,
+      "detail": "result"
+    },
+    {
+      "name": "B50 结算 0.35s 后全屏点击 1 次→立即重开 playing，状态清零",
+      "ok": true,
+      "detail": "state=playing score=0 combo=0 hp=100 judged=0 t=0.19"
+    },
+    {
+      "name": "B51 评级阈值：S≥90% / A≥78% / B+≥66% / B≥50% / C <50%",
+      "ok": true,
+      "detail": "{\"S\":[\"S\",\"A\"],\"A\":[\"A\",\"B+\"],\"Bp\":[\"B+\",\"B\"],\"B\":[\"B\",\"C\"],\"C0\":\"C\",\"stove\":\"C\"}"
+    },
+    {
+      "name": "B52 熄火固定 C（即使分数达 S 线）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B53 灶火 ≤0 触发熄火：state=stoveout、hp=0、禁止继续判定",
+      "ok": true,
+      "detail": "state=stoveout hp=0 judge={\"perfect\":0,\"great\":0,\"good\":0,\"miss\":1,\"tianyi\":0,\"bashi\":0,\"yaode\":0,\"loule\":1,\"cells\":0,\"empty\":0,\"judged\":1}"
+    },
+    {
+      "name": "B54 熄火音效触发（stove_out sfx 播放）",
+      "ok": true,
+      "detail": "{\"count\":2,\"ui_tap\":5,\"hit_tianyi\":178,\"hit_bashi\":4,\"hit_yaode\":4,\"miss\":4,\"hold_start\":17,\"hold_end\":15,\"hold_cell\":2,\"flip\":19,\"combo\":15,\"record\":1,\"firework\":3,\"stove_out\":1,\"drop_gong\":1}"
+    },
+    {
+      "name": "B55 熄火 1.2s 演出后进入结算，评级固定 C、标「熄火 · 提前打烊」",
+      "ok": true,
+      "detail": "{\"grade\":\"C\",\"sub\":\"熄火 · 提前打烊\",\"hp\":0,\"stoveOut\":true,\"next\":{\"grade\":\"B\",\"target\":96260},\"diff\":96260}"
+    },
+    {
+      "name": "B56 熄火结算后再来一局：1 次点击重开 playing",
+      "ok": true,
+      "detail": "state=playing score=0 hp=100"
+    },
+    {
+      "name": "B57 九大碗 drop_a：开碗命中 + spread 拼盘已淡入（alpha≥0.75）",
+      "ok": true,
+      "detail": "t=38.10 section=drop_a judge={\"perfect\":2,\"great\":0,\"good\":0,\"miss\":0,\"tianyi\":2,\"bashi\":0,\"yaode\":0,\"loule\":0,\"cells\":0,\"empty\":0,\"judged\":2} spread=1.00"
+    },
+    {
+      "name": "B57b drop 段含拼盘展示时帧率 ≥55fps",
+      "ok": true,
+      "detail": "fps=60 frame=16.6 slow=16"
+    },
+    {
+      "name": "B57c spread 时间轴：drop_b 保持=1 / 回气段淡出<1 / 非 drop 段=0",
+      "ok": true,
+      "detail": "drop_b=1.00 breathe=0.63 intro=0.00"
+    },
+    {
+      "name": "B58 暂停遮罩静音按钮 → muted=true 并写 lw_v2_muted",
+      "ok": true,
+      "detail": "muted=true"
+    },
+    {
+      "name": "B59 重载后静音偏好保留（muted=true, 标题静音图标）",
+      "ok": true,
+      "detail": "muted=true"
+    },
+    {
+      "name": "B60 特性页 console error=0 / exception=0 / 无外链请求",
+      "ok": true,
+      "detail": "errors=0 exc=0 "
+    },
+    {
+      "name": "B61 音频使用真实 SFX 文件（无合成兜底）+ 帧率 ≥55",
+      "ok": true,
+      "detail": "{\"fps\":60,\"sfxSynth\":{},\"sfxLoaded\":15,\"judged\":{\"perfect\":0,\"great\":0,\"good\":0,\"miss\":0,\"tianyi\":0,\"bashi\":0,\"yaode\":0,\"loule\":0,\"cells\":0,\"empty\":0,\"judged\":0}}"
+    },
+    {
+      "name": "C1 390×844 真·满屏：画布铺满视口无黑边（rect=390×844@0,0）",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":0,\"w\":390,\"h\":844,\"vw\":390,\"vh\":844}"
+    },
+    {
+      "name": "C1b 动态逻辑高度 H=584（270×844/390）、判定线=H-78=506、砧板 506–528",
+      "ok": true,
+      "detail": "{\"W\":270,\"H\":584,\"baseH\":480,\"hitY\":506,\"boardBottom\":528,\"bottomH\":56,\"scale\":1.4444444444444444,\"pixelRatio\":2,\"backingW\":540,\"backingH\":1168,\"landscape\":false,\"controls\":{\"hitSize\":48,\"pause\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"titleMute\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"pauseMute\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"pauseRestart\":{\"x\":35,\"y\":472,\"w\":200,\"h\":48},\"calMinus\":{\"x\":43,\"y\":528,\"w\":48,\"h\":48},\"calValue\":{\"x\":103,\"y\":528,\"w\":64,\"h\":48},\"calPlus\":{\"x\":179,\"y\":528,\"w\":48,\"h\":48},\"resultMute\":{\"x\":214,\"y\":528,\"w\":48,\"h\":48},\"resultBack\":{\"x\":87,\"y\":528,\"w\":96,\"h\":48},\"resultAgain\":{\"x\":43,\"y\":468,\"w\":184,\"h\":52}}}"
+    },
+    {
+      "name": "C2 390×844 点击开灶（缩放坐标换算）→ playing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C3 缩放后 nextCue 第 1 拍 (3.75s, 排骨, lane0)",
+      "ok": true,
+      "detail": "{\"index\":0,\"t\":3750,\"lane\":0,\"type\":\"chop\",\"item\":\"ribs\",\"dt\":-9.33333333333303}"
+    },
+    {
+      "name": "C4 390×844 满屏动态高度下真实点击命中第 1 拍（天衣/巴适/要得）",
+      "ok": true,
+      "detail": "judge={\"perfect\":1,\"great\":0,\"good\":0,\"miss\":0,\"tianyi\":1,\"bashi\":0,\"yaode\":0,\"loule\":0,\"cells\":0,\"empty\":0,\"judged\":1} deltas=8.9 H=584 hitY=506"
+    },
+    {
+      "name": "C4b 动态判定线附近坐标（y=HIT_Y-20）点击同样命中（全屏判定）",
+      "ok": true,
+      "detail": "judge={\"perfect\":2,\"great\":0,\"good\":0,\"miss\":0,\"tianyi\":2,\"bashi\":0,\"yaode\":0,\"loule\":0,\"cells\":0,\"empty\":0,\"judged\":2}"
+    },
+    {
+      "name": "C5 横屏（844×390）显示「请竖屏游玩」遮罩并自动暂停",
+      "ok": true,
+      "detail": "{\"display\":\"flex\",\"text\":\"请竖屏游玩\\n《腊味节拍》需竖屏 · 请旋转手机\",\"state\":\"paused\",\"reason\":\"rotate\",\"land\":true}"
+    },
+    {
+      "name": "C6 转回竖屏遮罩隐藏、保持暂停不自动恢复",
+      "ok": true,
+      "detail": "{\"display\":\"none\",\"state\":\"paused\",\"land\":false}"
+    },
+    {
+      "name": "C7 继续后满屏恢复 390×844（H=584）",
+      "ok": true,
+      "detail": "{\"state\":\"playing\",\"layout\":{\"W\":270,\"H\":584,\"baseH\":480,\"hitY\":506,\"boardBottom\":528,\"bottomH\":56,\"scale\":1.4444444444444444,\"pixelRatio\":2,\"backingW\":540,\"backingH\":1168,\"landscape\":false,\"controls\":{\"hitSize\":48,\"pause\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"titleMute\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"pauseMute\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"pauseRestart\":{\"x\":35,\"y\":472,\"w\":200,\"h\":48},\"calMinus\":{\"x\":43,\"y\":528,\"w\":48,\"h\":48},\"calValue\":{\"x\":103,\"y\":528,\"w\":64,\"h\":48},\"calPlus\":{\"x\":179,\"y\":528,\"w\":48,\"h\":48},\"resultMute\":{\"x\":214,\"y\":528,\"w\":48,\"h\":48},\"resultBack\":{\"x\":87,\"y\":528,\"w\":96,\"h\":48},\"resultAgain\":{\"x\":43,\"y\":468,\"w\":184,\"h\":52}}},\"rect\":{\"x\":0,\"y\":0,\"w\":390,\"h\":844,\"vw\":390,\"vh\":844}}"
+    },
+    {
+      "name": "C7b 390×844 S 评级结算（含九大碗拼盘展示）",
+      "ok": true,
+      "detail": "grade=S"
+    },
+    {
+      "name": "C8 390×844 + 横竖屏切换 console error=0 / exception=0",
+      "ok": true,
+      "detail": "errors=0 exc=0"
+    },
+    {
+      "name": "E1 360×780 满屏铺满（rect=视口，无黑边）",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":0,\"w\":360,\"h\":780,\"vw\":360,\"vh\":780}"
+    },
+    {
+      "name": "E2 360×780 动态高度 H=585，判定线=H-78=507，底部 56px 操作区",
+      "ok": true,
+      "detail": "{\"W\":270,\"H\":585,\"baseH\":480,\"hitY\":507,\"boardBottom\":529,\"bottomH\":56,\"scale\":1.3333333333333333,\"pixelRatio\":2,\"backingW\":540,\"backingH\":1170,\"landscape\":false,\"controls\":{\"hitSize\":48,\"pause\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"titleMute\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"pauseMute\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"pauseRestart\":{\"x\":35,\"y\":473,\"w\":200,\"h\":48},\"calMinus\":{\"x\":43,\"y\":529,\"w\":48,\"h\":48},\"calValue\":{\"x\":103,\"y\":529,\"w\":64,\"h\":48},\"calPlus\":{\"x\":179,\"y\":529,\"w\":48,\"h\":48},\"resultMute\":{\"x\":214,\"y\":529,\"w\":48,\"h\":48},\"resultBack\":{\"x\":87,\"y\":529,\"w\":96,\"h\":48},\"resultAgain\":{\"x\":43,\"y\":469,\"w\":184,\"h\":52}}}"
+    },
+    {
+      "name": "E3 360×780 动态判定线坐标点击命中（全屏判定，无空挥/漏拍）",
+      "ok": true,
+      "detail": "H=585 hitY=507"
+    },
+    {
+      "name": "E4 360×780 对局 60fps（fps≥55）",
+      "ok": true,
+      "detail": "fps=58"
+    },
+    {
+      "name": "E6 360×780 热区 ≥48 逻辑(=≥60 CSS px)、间距 ≥8、均在画布内",
+      "ok": true,
+      "detail": "{\"hs\":48,\"sc\":1.333,\"gaps\":[8,88,31,8],\"bad\":[]}"
+    },
+    {
+      "name": "E5 360×780 console error=0 / exception=0",
+      "ok": true,
+      "detail": "errors=0 exc=0 "
+    },
+    {
+      "name": "E1 412×915 满屏铺满（rect=视口，无黑边）",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":0,\"w\":412,\"h\":915,\"vw\":412,\"vh\":915}"
+    },
+    {
+      "name": "E2 412×915 动态高度 H=600，判定线=H-78=522，底部 56px 操作区",
+      "ok": true,
+      "detail": "{\"W\":270,\"H\":600,\"baseH\":480,\"hitY\":522,\"boardBottom\":544,\"bottomH\":56,\"scale\":1.525925925925926,\"pixelRatio\":2,\"backingW\":540,\"backingH\":1200,\"landscape\":false,\"controls\":{\"hitSize\":48,\"pause\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"titleMute\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"pauseMute\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"pauseRestart\":{\"x\":35,\"y\":488,\"w\":200,\"h\":48},\"calMinus\":{\"x\":43,\"y\":544,\"w\":48,\"h\":48},\"calValue\":{\"x\":103,\"y\":544,\"w\":64,\"h\":48},\"calPlus\":{\"x\":179,\"y\":544,\"w\":48,\"h\":48},\"resultMute\":{\"x\":214,\"y\":544,\"w\":48,\"h\":48},\"resultBack\":{\"x\":87,\"y\":544,\"w\":96,\"h\":48},\"resultAgain\":{\"x\":43,\"y\":484,\"w\":184,\"h\":52}}}"
+    },
+    {
+      "name": "E3 412×915 动态判定线坐标点击命中（全屏判定，无空挥/漏拍）",
+      "ok": true,
+      "detail": "H=600 hitY=522"
+    },
+    {
+      "name": "E4 412×915 对局 60fps（fps≥55）",
+      "ok": true,
+      "detail": "fps=58"
+    },
+    {
+      "name": "E6 412×915 热区 ≥48 逻辑(=≥60 CSS px)、间距 ≥8、均在画布内",
+      "ok": true,
+      "detail": "{\"hs\":48,\"sc\":1.526,\"gaps\":[8,88,31,8],\"bad\":[]}"
+    },
+    {
+      "name": "E7 412×915 S 评级结算（含九大碗拼盘展示）",
+      "ok": true,
+      "detail": "grade=S"
+    },
+    {
+      "name": "E5 412×915 console error=0 / exception=0",
+      "ok": true,
+      "detail": "errors=0 exc=0 "
+    },
+    {
+      "name": "E1 270×480 满屏铺满（rect=视口，无黑边）",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":0,\"w\":270,\"h\":480,\"vw\":270,\"vh\":480}"
+    },
+    {
+      "name": "E2 270×480 动态高度 H=480，判定线=H-78=402，底部 56px 操作区",
+      "ok": true,
+      "detail": "{\"W\":270,\"H\":480,\"baseH\":480,\"hitY\":402,\"boardBottom\":424,\"bottomH\":56,\"scale\":1,\"pixelRatio\":2,\"backingW\":540,\"backingH\":960,\"landscape\":false,\"controls\":{\"hitSize\":60,\"pause\":{\"x\":202,\"y\":6,\"w\":60,\"h\":60},\"titleMute\":{\"x\":202,\"y\":6,\"w\":60,\"h\":60},\"pauseMute\":{\"x\":202,\"y\":6,\"w\":60,\"h\":60},\"pauseRestart\":{\"x\":35,\"y\":344,\"w\":200,\"h\":60},\"calMinus\":{\"x\":43,\"y\":412,\"w\":60,\"h\":60},\"calValue\":{\"x\":103,\"y\":412,\"w\":64,\"h\":60},\"calPlus\":{\"x\":167,\"y\":412,\"w\":60,\"h\":60},\"resultMute\":{\"x\":202,\"y\":412,\"w\":60,\"h\":60},\"resultBack\":{\"x\":87,\"y\":412,\"w\":96,\"h\":60},\"resultAgain\":{\"x\":43,\"y\":344,\"w\":184,\"h\":60}}}"
+    },
+    {
+      "name": "E3 270×480 动态判定线坐标点击命中（全屏判定，无空挥/漏拍）",
+      "ok": true,
+      "detail": "H=480 hitY=402"
+    },
+    {
+      "name": "E4 270×480 对局 60fps（fps≥55）",
+      "ok": true,
+      "detail": "fps=60"
+    },
+    {
+      "name": "E6 270×480 热区 ≥60 逻辑(=≥60 CSS px)、间距 ≥8、均在画布内",
+      "ok": true,
+      "detail": "{\"hs\":60,\"sc\":1,\"gaps\":[8,64,19,8],\"bad\":[]}"
+    },
+    {
+      "name": "E5 270×480 console error=0 / exception=0",
+      "ok": true,
+      "detail": "errors=0 exc=0 "
+    },
+    {
+      "name": "E1 360×640 满屏铺满（rect=视口，无黑边）",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":0,\"w\":360,\"h\":640,\"vw\":360,\"vh\":640}"
+    },
+    {
+      "name": "E2 360×640 动态高度 H=480，判定线=H-78=402，底部 56px 操作区",
+      "ok": true,
+      "detail": "{\"W\":270,\"H\":480,\"baseH\":480,\"hitY\":402,\"boardBottom\":424,\"bottomH\":56,\"scale\":1.3333333333333333,\"pixelRatio\":2,\"backingW\":540,\"backingH\":960,\"landscape\":false,\"controls\":{\"hitSize\":48,\"pause\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"titleMute\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"pauseMute\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"pauseRestart\":{\"x\":35,\"y\":368,\"w\":200,\"h\":48},\"calMinus\":{\"x\":43,\"y\":424,\"w\":48,\"h\":48},\"calValue\":{\"x\":103,\"y\":424,\"w\":64,\"h\":48},\"calPlus\":{\"x\":179,\"y\":424,\"w\":48,\"h\":48},\"resultMute\":{\"x\":214,\"y\":424,\"w\":48,\"h\":48},\"resultBack\":{\"x\":87,\"y\":424,\"w\":96,\"h\":48},\"resultAgain\":{\"x\":43,\"y\":364,\"w\":184,\"h\":52}}}"
+    },
+    {
+      "name": "E3 360×640 动态判定线坐标点击命中（全屏判定，无空挥/漏拍）",
+      "ok": true,
+      "detail": "H=480 hitY=402"
+    },
+    {
+      "name": "E4 360×640 对局 60fps（fps≥55）",
+      "ok": true,
+      "detail": "fps=58"
+    },
+    {
+      "name": "E6 360×640 热区 ≥48 逻辑(=≥60 CSS px)、间距 ≥8、均在画布内",
+      "ok": true,
+      "detail": "{\"hs\":48,\"sc\":1.333,\"gaps\":[8,88,31,8],\"bad\":[]}"
+    },
+    {
+      "name": "E5 360×640 console error=0 / exception=0",
+      "ok": true,
+      "detail": "errors=0 exc=0 "
+    },
+    {
+      "name": "E1 430×932 满屏铺满（rect=视口，无黑边）",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":0,\"w\":430,\"h\":932,\"vw\":430,\"vh\":932}"
+    },
+    {
+      "name": "E2 430×932 动态高度 H=585，判定线=H-78=507，底部 56px 操作区",
+      "ok": true,
+      "detail": "{\"W\":270,\"H\":585,\"baseH\":480,\"hitY\":507,\"boardBottom\":529,\"bottomH\":56,\"scale\":1.5925925925925926,\"pixelRatio\":2,\"backingW\":540,\"backingH\":1170,\"landscape\":false,\"controls\":{\"hitSize\":48,\"pause\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"titleMute\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"pauseMute\":{\"x\":214,\"y\":6,\"w\":48,\"h\":48},\"pauseRestart\":{\"x\":35,\"y\":473,\"w\":200,\"h\":48},\"calMinus\":{\"x\":43,\"y\":529,\"w\":48,\"h\":48},\"calValue\":{\"x\":103,\"y\":529,\"w\":64,\"h\":48},\"calPlus\":{\"x\":179,\"y\":529,\"w\":48,\"h\":48},\"resultMute\":{\"x\":214,\"y\":529,\"w\":48,\"h\":48},\"resultBack\":{\"x\":87,\"y\":529,\"w\":96,\"h\":48},\"resultAgain\":{\"x\":43,\"y\":469,\"w\":184,\"h\":52}}}"
+    },
+    {
+      "name": "E3 430×932 动态判定线坐标点击命中（全屏判定，无空挥/漏拍）",
+      "ok": true,
+      "detail": "H=585 hitY=507"
+    },
+    {
+      "name": "E4 430×932 对局 60fps（fps≥55）",
+      "ok": true,
+      "detail": "fps=58"
+    },
+    {
+      "name": "E6 430×932 热区 ≥48 逻辑(=≥60 CSS px)、间距 ≥8、均在画布内",
+      "ok": true,
+      "detail": "{\"hs\":48,\"sc\":1.593,\"gaps\":[8,88,31,8],\"bad\":[]}"
+    },
+    {
+      "name": "E5 430×932 console error=0 / exception=0",
+      "ok": true,
+      "detail": "errors=0 exc=0 "
+    },
+    {
+      "name": "E1 320×568 满屏铺满（rect=视口，无黑边）",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":0,\"w\":320,\"h\":568,\"vw\":320,\"vh\":568}"
+    },
+    {
+      "name": "E2 320×568 动态高度 H=480，判定线=H-78=402，底部 56px 操作区",
+      "ok": true,
+      "detail": "{\"W\":270,\"H\":480,\"baseH\":480,\"hitY\":402,\"boardBottom\":424,\"bottomH\":56,\"scale\":1.1851851851851851,\"pixelRatio\":2,\"backingW\":540,\"backingH\":960,\"landscape\":false,\"controls\":{\"hitSize\":51,\"pause\":{\"x\":211,\"y\":6,\"w\":51,\"h\":51},\"titleMute\":{\"x\":211,\"y\":6,\"w\":51,\"h\":51},\"pauseMute\":{\"x\":211,\"y\":6,\"w\":51,\"h\":51},\"pauseRestart\":{\"x\":35,\"y\":362,\"w\":200,\"h\":51},\"calMinus\":{\"x\":43,\"y\":421,\"w\":51,\"h\":51},\"calValue\":{\"x\":103,\"y\":421,\"w\":64,\"h\":51},\"calPlus\":{\"x\":176,\"y\":421,\"w\":51,\"h\":51},\"resultMute\":{\"x\":211,\"y\":421,\"w\":51,\"h\":51},\"resultBack\":{\"x\":87,\"y\":421,\"w\":96,\"h\":51},\"resultAgain\":{\"x\":43,\"y\":361,\"w\":184,\"h\":52}}}"
+    },
+    {
+      "name": "E3 320×568 动态判定线坐标点击命中（全屏判定，无空挥/漏拍）",
+      "ok": true,
+      "detail": "H=480 hitY=402"
+    },
+    {
+      "name": "E4 320×568 对局 60fps（fps≥55）",
+      "ok": true,
+      "detail": "fps=60"
+    },
+    {
+      "name": "E6 320×568 热区 ≥51 逻辑(=≥60 CSS px)、间距 ≥8、均在画布内",
+      "ok": true,
+      "detail": "{\"hs\":51,\"sc\":1.185,\"gaps\":[8,82,28,8],\"bad\":[]}"
+    },
+    {
+      "name": "E5 320×568 console error=0 / exception=0",
+      "ok": true,
+      "detail": "errors=0 exc=0 "
+    },
+    {
+      "name": "F1 标题静音热区左上内角(2,2)命中：仅静音不开始游戏",
+      "ok": true,
+      "detail": "title muted=true"
+    },
+    {
+      "name": "F2 标题静音热区左外 3px 不误触：进入开始流程（非 title）",
+      "ok": true,
+      "detail": "playing"
+    },
+    {
+      "name": "F3 对局暂停热区左上内角(2,2)命中暂停，且不产生空挥/判定",
+      "ok": true,
+      "detail": "paused empty=0 judged=0"
+    },
+    {
+      "name": "F4 暂停后点击遮罩继续 → playing",
+      "ok": true,
+      "detail": "playing"
+    },
+    {
+      "name": "F5 顶部 HUD 条（y<20）不计判定/不空挥/不暂停",
+      "ok": true,
+      "detail": "empty 0→0"
+    },
+    {
+      "name": "F6 暂停热区外 3px 走全屏判定（空挥 +1，不暂停）",
+      "ok": true,
+      "detail": "state=playing empty=1"
+    },
+    {
+      "name": "F7 长按下第二指点顶部 HUD/暂停热区被忽略：保持 playing+ACTIVE_HOLD、0 空挥/0 漏",
+      "ok": true,
+      "detail": "state=playing hold={\"index\":16,\"cellsDone\":0,\"cells\":1,\"endMs\":14062.5,\"state\":\"holding\"} empty=0 miss=0"
+    },
+    {
+      "name": "F8 长按正常尾判命中（无漏/无空挥/持续分 1/连击 2）",
+      "ok": true,
+      "detail": "judge={\"perfect\":2,\"great\":0,\"good\":0,\"miss\":0,\"tianyi\":2,\"bashi\":0,\"yaode\":0,\"loule\":0,\"cells\":1,\"empty\":0,\"judged\":2} combo=2"
+    },
+    {
+      "name": "F9 长按结束后仍可正常暂停（守卫后单指暂停热区有效）",
+      "ok": true,
+      "detail": "covered by F10"
+    },
+    {
+      "name": "F10 暂停校准 −/+ 独立生效（-10 → +10），不穿透恢复",
+      "ok": true,
+      "detail": "cal -10→10 state=paused"
+    },
+    {
+      "name": "F11 校准值持久化 lw_v2_calib=\"10\" 且试拍音效(count)播放",
+      "ok": true,
+      "detail": "ls=10"
+    },
+    {
+      "name": "F12 暂停遮罩静音按钮独立生效（不穿透恢复）",
+      "ok": true,
+      "detail": "mute true→false state=paused"
+    },
+    {
+      "name": "F13 暂停「重新开始」热区右下内角命中 → playing 状态清零",
+      "ok": true,
+      "detail": "playing t=0.23"
+    },
+    {
+      "name": "F14 重载后校准值保留（calibMs=10）",
+      "ok": true,
+      "detail": "calib=10"
+    },
+    {
+      "name": "F15 手感校准生效：同窗口 calib 0→+40ms，判定 Δ 增加约 40ms 且两次均命中",
+      "ok": true,
+      "detail": "{\"a\":{\"obs\":-68.66666666666652,\"judge\":{\"perfect\":0,\"great\":1,\"good\":0,\"miss\":0,\"tianyi\":0,\"bashi\":1,\"yaode\":0,\"loule\":0,\"cells\":0,\"empty\":0,\"judged\":1},\"delta\":68.4},\"b\":{\"obs\":-68.66666666666606,\"judge\":{\"perfect\":0,\"great\":0,\"good\":1,\"miss\":0,\"tianyi\":0,\"bashi\":0,\"yaode\":1,\"loule\":0,\"cells\":0,\"empty\":0,\"judged\":1},\"delta\":108.6},\"shift\":40.19999999999999}"
+    },
+    {
+      "name": "F16 结算 0.35s 内快速连点 10 次不重开（保持 result）",
+      "ok": true,
+      "detail": "result"
+    },
+    {
+      "name": "A11 完整 ~84s 曲终自动进入结算",
+      "ok": true,
+      "detail": "elapsed=77.5s"
+    },
+    {
+      "name": "A12 首局不熄火：灶火终值=20、stoveOut=false",
+      "ok": true,
+      "detail": "hp=20 tier=弱火 stoveOut=false"
+    },
+    {
+      "name": "A13 结算统计：4 天衣 / 153 漏 / 159 音符数? ",
+      "ok": true,
+      "detail": "P4 M153 score=4000 maxCombo=4 totalNotes=157"
+    },
+    {
+      "name": "A14 首局低分评级 C、达成率 2%、未熄火副标题",
+      "ok": true,
+      "detail": "grade=C acc=2% sub=火候还嫩 · 再来一局"
+    },
+    {
+      "name": "A15 新纪录（首次）写入 lw_v2_best JSON",
+      "ok": true,
+      "detail": "{\"score\":4000,\"grade\":\"C\",\"maxCombo\":4,\"acc\":2}"
+    },
+    {
+      "name": "A16 localStorage lw_v2_played=\"1\" 且 lw_v2_best JSON 可解析",
+      "ok": true,
+      "detail": "{\"played\":\"1\",\"best\":\"{\\\"score\\\":4000,\\\"grade\\\":\\\"C\\\",\\\"maxCombo\\\":4,\\\"acc\\\":2}\"}"
+    },
+    {
+      "name": "A17 离下一档显示 B（差 92,260）",
+      "ok": true,
+      "detail": "{\"grade\":\"B\",\"target\":96260} diff=92260"
+    },
+    {
+      "name": "A18 首局全程 console error=0 / exception=0",
+      "ok": true,
+      "detail": "errors=0 exc=0 "
+    },
+    {
+      "name": "A19 对局帧率 ≥55fps",
+      "ok": true,
+      "detail": "fps=60 frame=16.6ms slow=2"
+    },
+    {
+      "name": "F17 结算静音热区连点 3 次只切静音、不触发重开",
+      "ok": true,
+      "detail": "state=result muted=false→true"
+    },
+    {
+      "name": "F18 结算「回到标题」热区内角命中 → title（不重开）",
+      "ok": true,
+      "detail": "title"
+    },
+    {
+      "name": "F19 结算「再来一局」按钮 1 次点击 → playing 状态清零",
+      "ok": true,
+      "detail": "playing score=0"
+    },
+    {
+      "name": "F20 移动端适配页 console error=0 / exception=0",
+      "ok": true,
+      "detail": "errors=0 exc=0 "
+    },
+    {
+      "name": "F21 样式包含 env(safe-area-inset-top/bottom) 安全区适配",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F22 安全区生效：画布=可用区（390×763，y=47），H=528、判定线=450",
+      "ok": true,
+      "detail": "{\"rect\":{\"x\":0,\"y\":47,\"w\":390,\"h\":763,\"vw\":390,\"vh\":844},\"H\":528,\"hitY\":450}"
+    },
+    {
+      "name": "F23 安全区内逻辑控件不越界（calMinus/resultMute 底边距逻辑底 8）",
+      "ok": true,
+      "detail": "{\"H\":528,\"calMinus\":{\"x\":43,\"y\":472,\"w\":48,\"h\":48},\"resultMute\":{\"x\":214,\"y\":472,\"w\":48,\"h\":48}}"
+    },
+    {
+      "name": "F24 去掉安全区后恢复 390×844（H=584）",
+      "ok": true,
+      "detail": "rectH=844 H=584"
+    },
+    {
+      "name": "D1 17s 真实跟拍：命中数 ≥18 且漏拍 ≤2",
+      "ok": true,
+      "detail": "actions={\"chop\":20,\"hold\":1,\"flip\":2} P23/G0/Gd1/M0 empty=0 score=24060 combo=24 maxCombo=24"
+    },
+    {
+      "name": "D2 三种操作都经真实指针完成（切/串/翻）",
+      "ok": true,
+      "detail": "{\"chop\":20,\"hold\":1,\"flip\":2}"
+    },
+    {
+      "name": "D3 连击 ≥15、倍率进入 ×1.05+、持续分 cells≥1",
+      "ok": true,
+      "detail": "maxCombo=24 mult=1.05 cells=1"
+    },
+    {
+      "name": "D4 得分 > 15000 且连击特效/真实 SFX 触发",
+      "ok": true,
+      "detail": "score=24060 sfx=[\"count\",\"hit_tianyi\",\"combo\",\"hold_start\",\"hold_cell\",\"hold_end\",\"hit_yaode\",\"flip\"]"
+    },
+    {
+      "name": "D5 对局帧率 ≥55fps",
+      "ok": true,
+      "detail": "fps=60 frame=16.7ms slow=1"
+    },
+    {
+      "name": "D6 截图：连击/VFX 与长按油带",
+      "ok": true,
+      "detail": "shotCombo=true shotHold=true"
+    },
+    {
+      "name": "D7 真实跟拍 console error=0 / exception=0",
+      "ok": true,
+      "detail": "errors=0 exc=0 "
+    }
+  ]
+}

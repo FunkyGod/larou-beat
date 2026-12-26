@@ -1,0 +1,133 @@
+{
+  "when": "2026-12-26T04:57:45.252Z",
+  "distSize": 2623514,
+  "pass": 25,
+  "total": 25,
+  "results": [
+    {
+      "name": "满屏竖屏 360x780",
+      "ok": true,
+      "detail": "rect=360.0x780.0 scroll=360x780 pixelated=pixelated"
+    },
+    {
+      "name": "标题态加载（67+ 图 / 无缺失）",
+      "ok": true,
+      "detail": "state=title imgs=77 missing=[]"
+    },
+    {
+      "name": "满屏竖屏 390x844",
+      "ok": true,
+      "detail": "rect=390.0x844.0 scroll=390x844 pixelated=pixelated"
+    },
+    {
+      "name": "满屏竖屏 412x915",
+      "ok": true,
+      "detail": "rect=412.0x915.0 scroll=412x915 pixelated=pixelated"
+    },
+    {
+      "name": "满屏竖屏 270x480",
+      "ok": true,
+      "detail": "rect=270.0x480.0 scroll=270x480 pixelated=pixelated"
+    },
+    {
+      "name": "横屏显示「请竖屏游玩」遮罩",
+      "ok": true,
+      "detail": "flex:visible:1"
+    },
+    {
+      "name": "首局不操作：前 4 音符自动天衣",
+      "ok": true,
+      "detail": "firstRun=true perfect=4 miss=16"
+    },
+    {
+      "name": "首局灶火下限 20 不熄火",
+      "ok": true,
+      "detail": "state=playing hp=20"
+    },
+    {
+      "name": "首局进行中未写 lw_v2_played",
+      "ok": true,
+      "detail": "lw_v2_played=null"
+    },
+    {
+      "name": "对局加载：谱面 157 / refMax 192525 / 阈值 / 音频 84.375s / 15 SFX",
+      "ok": true,
+      "detail": "notes=157 refMax=192525 dur=84.375 sfx=15 decodeMs=200"
+    },
+    {
+      "name": "全屏任意处判定（同音符不同落点均天衣）",
+      "ok": true,
+      "detail": "perfect=3 great=0 good=0 empty=0 deltas=[1,12,14]"
+    },
+    {
+      "name": "判定窗口：|Δ|≤50 天衣 / ≤95 巴适 / ≤140 要得（逐次按实际 Δ 核对分档）",
+      "ok": true,
+      "detail": "#3 Δ=-51.0→great  #4 Δ=120.3→good  #5 Δ=120.8→good  #6 Δ=1.1→perfect"
+    },
+    {
+      "name": "连击倍率随连击上升",
+      "ok": true,
+      "detail": "combo=16 mult=1.05"
+    },
+    {
+      "name": "长按：头判/持续分/尾判",
+      "ok": true,
+      "detail": "head=perfect tail=perfect cells=1"
+    },
+    {
+      "name": "翻面：左滑命中",
+      "ok": true,
+      "detail": "result=perfect delta=20.7 combo=21"
+    },
+    {
+      "name": "翻面：点按不触发判定",
+      "ok": true,
+      "detail": "state=missed result=miss"
+    },
+    {
+      "name": "翻面：慢拖（>350ms）忽略不判",
+      "ok": true,
+      "detail": "state=missed result=miss"
+    },
+    {
+      "name": "长按：提前松手→尾漏",
+      "ok": true,
+      "detail": "head=perfect tail=miss"
+    },
+    {
+      "name": "长按：按住超过尾+140ms→自动要得收尾",
+      "ok": true,
+      "detail": "head=perfect tail=good"
+    },
+    {
+      "name": "判定统计与逐音符结果一致 + 长按/翻面各分支结果正确",
+      "ok": true,
+      "detail": "judge={\"perfect\":26,\"great\":2,\"good\":3,\"miss\":4,\"tianyi\":26,\"bashi\":2,\"yaode\":3,\"loule\":4,\"cells\":2,\"empty\":1,\"judged\":35} expected={\"perfect\":26,\"great\":2,\"good\":3,\"miss\":4,\"cells\":0} #19flip=perfect #21tap=miss #24slowdrag=miss #16tail=perfect #28tail=miss #30tail=good combo=4 hp=93 score=28928"
+    },
+    {
+      "name": "暂停：状态 paused 且计时冻结",
+      "ok": true,
+      "detail": "state=paused t1=22.53 t2=22.53"
+    },
+    {
+      "name": "恢复：继续计时",
+      "ok": true,
+      "detail": "state=playing t=22.89"
+    },
+    {
+      "name": "对局全程 console 0 error / 0 exception",
+      "ok": true,
+      "detail": "errors=0 exc=0 fps=60"
+    },
+    {
+      "name": "熄火：漏 17 次归零 → 熄火结算（强制 C）",
+      "ok": true,
+      "detail": "state=result stoveOut=true grade=C hp=0 miss=17 sawStoveState=true resultKeys=score,scoreExact,grade,gradeColor,subtitle,subtitle2,maxCombo,perfect,great,good,miss,acc"
+    },
+    {
+      "name": "熄火对局 console 0 error / 0 exception",
+      "ok": true,
+      "detail": "errors=0 exc=0"
+    }
+  ]
+}

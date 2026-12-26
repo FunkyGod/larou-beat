@@ -1,0 +1,1080 @@
+{
+  "sprites/action_icons.png": {
+    "name": "action_icons",
+    "frameW": 48,
+    "frameH": 48,
+    "frames": 3,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      24,
+      24
+    ],
+    "pixelRatio": 2,
+    "bytes": 710
+  },
+  "sprites/basket.png": {
+    "name": "basket",
+    "frameW": 144,
+    "frameH": 72,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      72,
+      36
+    ],
+    "pixelRatio": 2,
+    "bytes": 1020
+  },
+  "sprites/bg_stage.png": {
+    "name": "bg_stage",
+    "frameW": 270,
+    "frameH": 480,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      0,
+      0
+    ],
+    "pixelRatio": 1,
+    "bytes": 15119
+  },
+  "sprites/bg_stage_anim.png": {
+    "name": "bg_stage_anim",
+    "frameW": 270,
+    "frameH": 480,
+    "frames": 4,
+    "fps": 6,
+    "loop": true,
+    "anchor": [
+      0,
+      0
+    ],
+    "pixelRatio": 1,
+    "bytes": 21141
+  },
+  "sprites/bg_title.png": {
+    "name": "bg_title",
+    "frameW": 270,
+    "frameH": 480,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      0,
+      0
+    ],
+    "pixelRatio": 1,
+    "bytes": 55102
+  },
+  "sprites/bg_title_anim.png": {
+    "name": "bg_title_anim",
+    "frameW": 270,
+    "frameH": 480,
+    "frames": 4,
+    "fps": 6,
+    "loop": true,
+    "anchor": [
+      0,
+      0
+    ],
+    "pixelRatio": 1,
+    "bytes": 64515
+  },
+  "sprites/board.png": {
+    "name": "board",
+    "frameW": 540,
+    "frameH": 44,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      0,
+      0
+    ],
+    "pixelRatio": 2,
+    "bytes": 824
+  },
+  "sprites/bowl_fenzhengrou.png": {
+    "name": "bowl_fenzhengrou",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1329
+  },
+  "sprites/bowl_jiasharou.png": {
+    "name": "bowl_jiasharou",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1207
+  },
+  "sprites/bowl_paigu.png": {
+    "name": "bowl_paigu",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1358
+  },
+  "sprites/bowl_shaobai.png": {
+    "name": "bowl_shaobai",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1287
+  },
+  "sprites/bowl_tianshaobai.png": {
+    "name": "bowl_tianshaobai",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1285
+  },
+  "sprites/bowl_xiangwan.png": {
+    "name": "bowl_xiangwan",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1276
+  },
+  "sprites/bowl_zhengji.png": {
+    "name": "bowl_zhengji",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1338
+  },
+  "sprites/bowl_zhengyu.png": {
+    "name": "bowl_zhengyu",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1118
+  },
+  "sprites/bowl_zhouzi.png": {
+    "name": "bowl_zhouzi",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1278
+  },
+  "sprites/button.png": {
+    "name": "button",
+    "frameW": 368,
+    "frameH": 112,
+    "frames": 2,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      184,
+      56
+    ],
+    "pixelRatio": 2,
+    "bytes": 1584
+  },
+  "sprites/chef_cheer.png": {
+    "name": "chef_cheer",
+    "frameW": 192,
+    "frameH": 176,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "anchor": [
+      76,
+      166
+    ],
+    "pixelRatio": 2,
+    "bytes": 13420
+  },
+  "sprites/chef_chop.png": {
+    "name": "chef_chop",
+    "frameW": 192,
+    "frameH": 176,
+    "frames": 4,
+    "fps": 24,
+    "loop": false,
+    "anchor": [
+      76,
+      166
+    ],
+    "pixelRatio": 2,
+    "bytes": 9674
+  },
+  "sprites/chef_hold.png": {
+    "name": "chef_hold",
+    "frameW": 192,
+    "frameH": 176,
+    "frames": 4,
+    "fps": 10,
+    "loop": true,
+    "anchor": [
+      76,
+      166
+    ],
+    "pixelRatio": 2,
+    "bytes": 8764
+  },
+  "sprites/chef_idle.png": {
+    "name": "chef_idle",
+    "frameW": 192,
+    "frameH": 176,
+    "frames": 4,
+    "fps": 10,
+    "loop": true,
+    "anchor": [
+      76,
+      166
+    ],
+    "pixelRatio": 2,
+    "bytes": 8502
+  },
+  "sprites/chef_miss.png": {
+    "name": "chef_miss",
+    "frameW": 192,
+    "frameH": 176,
+    "frames": 4,
+    "fps": 24,
+    "loop": false,
+    "anchor": [
+      76,
+      166
+    ],
+    "pixelRatio": 2,
+    "bytes": 9580
+  },
+  "sprites/chicken.png": {
+    "name": "chicken",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 3020
+  },
+  "sprites/clouds.png": {
+    "name": "clouds",
+    "frameW": 540,
+    "frameH": 96,
+    "frames": 4,
+    "fps": 4,
+    "loop": true,
+    "anchor": [
+      0,
+      0
+    ],
+    "pixelRatio": 2,
+    "bytes": 2020
+  },
+  "sprites/digits.png": {
+    "name": "digits",
+    "frameW": 24,
+    "frameH": 36,
+    "frames": 10,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      12,
+      18
+    ],
+    "pixelRatio": 2,
+    "bytes": 606
+  },
+  "sprites/duck.png": {
+    "name": "duck",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 2600
+  },
+  "sprites/fish.png": {
+    "name": "fish",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 2081
+  },
+  "sprites/goose.png": {
+    "name": "goose",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 2273
+  },
+  "sprites/hand_hold.png": {
+    "name": "hand_hold",
+    "frameW": 80,
+    "frameH": 80,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      40,
+      40
+    ],
+    "pixelRatio": 2,
+    "bytes": 475
+  },
+  "sprites/hand_swipe.png": {
+    "name": "hand_swipe",
+    "frameW": 80,
+    "frameH": 80,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      40,
+      40
+    ],
+    "pixelRatio": 2,
+    "bytes": 409
+  },
+  "sprites/hand_tap.png": {
+    "name": "hand_tap",
+    "frameW": 80,
+    "frameH": 80,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      40,
+      40
+    ],
+    "pixelRatio": 2,
+    "bytes": 425
+  },
+  "sprites/head.png": {
+    "name": "head",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 3540
+  },
+  "sprites/hearth.png": {
+    "name": "hearth",
+    "frameW": 160,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      80,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1280
+  },
+  "sprites/jiudawan_spread.png": {
+    "name": "jiudawan_spread",
+    "frameW": 540,
+    "frameH": 360,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      270,
+      180
+    ],
+    "pixelRatio": 2,
+    "bytes": 17560
+  },
+  "sprites/judge_good.png": {
+    "name": "judge_good",
+    "frameW": 224,
+    "frameH": 64,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      112,
+      32
+    ],
+    "pixelRatio": 2,
+    "bytes": 572
+  },
+  "sprites/judge_great.png": {
+    "name": "judge_great",
+    "frameW": 224,
+    "frameH": 64,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      112,
+      32
+    ],
+    "pixelRatio": 2,
+    "bytes": 525
+  },
+  "sprites/judge_miss.png": {
+    "name": "judge_miss",
+    "frameW": 224,
+    "frameH": 64,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      112,
+      32
+    ],
+    "pixelRatio": 2,
+    "bytes": 604
+  },
+  "sprites/judge_perfect.png": {
+    "name": "judge_perfect",
+    "frameW": 224,
+    "frameH": 64,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      112,
+      32
+    ],
+    "pixelRatio": 2,
+    "bytes": 1024
+  },
+  "sprites/lantern.png": {
+    "name": "lantern",
+    "frameW": 68,
+    "frameH": 112,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      34,
+      4
+    ],
+    "pixelRatio": 2,
+    "bytes": 806
+  },
+  "sprites/lantern_anim.png": {
+    "name": "lantern_anim",
+    "frameW": 48,
+    "frameH": 64,
+    "frames": 4,
+    "fps": 6,
+    "loop": true,
+    "anchor": [
+      24,
+      2
+    ],
+    "pixelRatio": 2,
+    "bytes": 1333
+  },
+  "sprites/leg.png": {
+    "name": "leg",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 2578
+  },
+  "sprites/logo.png": {
+    "name": "logo",
+    "frameW": 420,
+    "frameH": 128,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      210,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 1900
+  },
+  "sprites/op_marks.png": {
+    "name": "op_marks",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1167
+  },
+  "sprites/panel.png": {
+    "name": "panel",
+    "frameW": 476,
+    "frameH": 528,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      238,
+      264
+    ],
+    "pixelRatio": 2,
+    "bytes": 1240
+  },
+  "sprites/pole.png": {
+    "name": "pole",
+    "frameW": 480,
+    "frameH": 32,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      240,
+      16
+    ],
+    "pixelRatio": 2,
+    "bytes": 310
+  },
+  "sprites/rank_a.png": {
+    "name": "rank_a",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      64,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 976
+  },
+  "sprites/rank_b.png": {
+    "name": "rank_b",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      64,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 956
+  },
+  "sprites/rank_bplus.png": {
+    "name": "rank_bplus",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      64,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 951
+  },
+  "sprites/rank_c.png": {
+    "name": "rank_c",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      64,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 955
+  },
+  "sprites/rank_s.png": {
+    "name": "rank_s",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      64,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 1164
+  },
+  "sprites/ribs.png": {
+    "name": "ribs",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 2903
+  },
+  "sprites/sausage.png": {
+    "name": "sausage",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 2712
+  },
+  "sprites/stars.png": {
+    "name": "stars",
+    "frameW": 540,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 6,
+    "loop": true,
+    "anchor": [
+      0,
+      0
+    ],
+    "pixelRatio": 2,
+    "bytes": 2387
+  },
+  "sprites/steamer.png": {
+    "name": "steamer",
+    "frameW": 112,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      56,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1100
+  },
+  "sprites/tail.png": {
+    "name": "tail",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 2368
+  },
+  "vfx/burst.png": {
+    "name": "burst",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 8,
+    "fps": 24,
+    "loop": false,
+    "anchor": [
+      64,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 6240
+  },
+  "vfx/coin.png": {
+    "name": "coin",
+    "frameW": 48,
+    "frameH": 48,
+    "frames": 6,
+    "fps": 18,
+    "loop": false,
+    "anchor": [
+      24,
+      24
+    ],
+    "pixelRatio": 2,
+    "bytes": 1246
+  },
+  "vfx/combo_big.png": {
+    "name": "combo_big",
+    "frameW": 192,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 20,
+    "loop": false,
+    "anchor": [
+      96,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 7801
+  },
+  "vfx/confetti.png": {
+    "name": "confetti",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 10,
+    "fps": 16,
+    "loop": false,
+    "anchor": [
+      64,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 5955
+  },
+  "vfx/ember.png": {
+    "name": "ember",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 8,
+    "fps": 16,
+    "loop": true,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 2675
+  },
+  "vfx/festival_stars.png": {
+    "name": "festival_stars",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 8,
+    "fps": 16,
+    "loop": true,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1894
+  },
+  "vfx/firework.png": {
+    "name": "firework",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 10,
+    "fps": 20,
+    "loop": false,
+    "anchor": [
+      96,
+      96
+    ],
+    "pixelRatio": 2,
+    "bytes": 18591
+  },
+  "vfx/flash.png": {
+    "name": "flash",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 4,
+    "fps": 32,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1138
+  },
+  "vfx/glow.png": {
+    "name": "glow",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "anchor": [
+      64,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 3703
+  },
+  "vfx/grease.png": {
+    "name": "grease",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 6,
+    "fps": 24,
+    "loop": false,
+    "anchor": [
+      48,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 2388
+  },
+  "vfx/item_aura.png": {
+    "name": "item_aura",
+    "frameW": 112,
+    "frameH": 112,
+    "frames": 9,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      56,
+      56
+    ],
+    "pixelRatio": 2,
+    "bytes": 3209
+  },
+  "vfx/judge_shine.png": {
+    "name": "judge_shine",
+    "frameW": 192,
+    "frameH": 96,
+    "frames": 4,
+    "fps": 24,
+    "loop": false,
+    "anchor": [
+      96,
+      48
+    ],
+    "pixelRatio": 2,
+    "bytes": 1229
+  },
+  "vfx/juice.png": {
+    "name": "juice",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 24,
+    "loop": false,
+    "anchor": [
+      64,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 4357
+  },
+  "vfx/lightning.png": {
+    "name": "lightning",
+    "frameW": 96,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 24,
+    "loop": false,
+    "anchor": [
+      48,
+      96
+    ],
+    "pixelRatio": 2,
+    "bytes": 8509
+  },
+  "vfx/note_trail.png": {
+    "name": "note_trail",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4,
+    "fps": 20,
+    "loop": true,
+    "anchor": [
+      32,
+      32
+    ],
+    "pixelRatio": 2,
+    "bytes": 805
+  },
+  "vfx/rainbow.png": {
+    "name": "rainbow",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 8,
+    "fps": 16,
+    "loop": true,
+    "anchor": [
+      64,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 6436
+  },
+  "vfx/ring.png": {
+    "name": "ring",
+    "frameW": 160,
+    "frameH": 160,
+    "frames": 6,
+    "fps": 24,
+    "loop": false,
+    "anchor": [
+      80,
+      80
+    ],
+    "pixelRatio": 2,
+    "bytes": 5337
+  },
+  "vfx/section_lights.png": {
+    "name": "section_lights",
+    "frameW": 270,
+    "frameH": 48,
+    "frames": 8,
+    "fps": 1,
+    "loop": false,
+    "anchor": [
+      135,
+      24
+    ],
+    "pixelRatio": 2,
+    "bytes": 3376
+  },
+  "vfx/slash.png": {
+    "name": "slash",
+    "frameW": 192,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 30,
+    "loop": false,
+    "anchor": [
+      96,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 4067
+  },
+  "vfx/spark.png": {
+    "name": "spark",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 24,
+    "loop": false,
+    "anchor": [
+      64,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 3461
+  },
+  "vfx/star.png": {
+    "name": "star",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6,
+    "fps": 24,
+    "loop": false,
+    "anchor": [
+      32,
+      32
+    ],
+    "pixelRatio": 2,
+    "bytes": 1226
+  },
+  "vfx/steam.png": {
+    "name": "steam",
+    "frameW": 96,
+    "frameH": 128,
+    "frames": 8,
+    "fps": 10,
+    "loop": true,
+    "anchor": [
+      48,
+      64
+    ],
+    "pixelRatio": 2,
+    "bytes": 3512
+  }
+}
